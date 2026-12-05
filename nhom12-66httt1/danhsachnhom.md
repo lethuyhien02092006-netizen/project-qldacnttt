@@ -2,10 +2,10 @@
 
 ## 1. Thông Tin Chung
 
-- **Tên nhóm:** [Điền tên nhóm theo định dạng: `<ten-nhom>-<ten-lop>`, ví dụ: `nhom01-65cntt1`]
-- **Tên lớp học phần:** [Điền mã hoặc tên lớp học phần Quản Lý Dự Án CNTT]
-- **Tên đề tài / dự án:** [Điền tên đề tài đồ án / dự án CNTT]
-- **Giảng viên hướng dẫn:** [Điền tên giảng viên]
+- **Tên nhóm:** `nhom12-66httt1`
+- **Tên lớp học phần:** `66HTTT1`   
+- **Tên đề tài / dự án:** `Xây dựng ứng dụng quản lý chi tiêu và cảnh báo vượt ngân sách cho sinh viên, đánh giá độ chính xác của các phương pháp dự báo chi tiêu đơn giản`
+- **Giảng viên hướng dẫn:** `Đỗ Oanh Cường`
 
 ---
 
@@ -13,9 +13,9 @@
 
 | STT | Họ và Tên | Mã Sinh Viên | Lớp Sinh Hoạt | Vai Trò Trong Dự Án | Nhiệm Vụ Phân Công | Tỷ Lệ Đóng Góp (%) | Email |
 | :-: | :--- | :-: | :-: | :--- | :--- | :-: | :--- |
-| 1 | [Nguyễn Văn A] | [20210001] | [65CNTT1] | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | a@student.edu.vn |
-| 2 | [Trần Thị B] | [20210002] | [65CNTT1] | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | b@student.edu.vn |
-| 3 | [Lê Văn C] | [20210003] | [65CNTT1] | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | c@student.edu.vn |
+| 1 | Lê Thúy Hiền | 2451160773 | 66HTTT1 | Nhóm trưởng (PM) | Lập Project Charter, WBS, quản lý tiến độ và điều phối nhóm | 100% | 2451160773@edu.tlu.vn |
+| 2 | Ngô Thị Thu Lợi | 2451160806 | 66HTTT1 | Thành viên (BA) | Phân tích yêu cầu, quản lý phạm vi, xây dựng tài liệu đặc tả | 100% | 2451160806@edu.tlu.vn |
+| 3 | Nguyễn Thị Huyền Trang | 2451160839 | 66HTTT1 | Thành viên (Dev/QA) | Ước lượng chi phí, quản lý rủi ro, kiểm thử và xây dựng demo | 100% | 2451160839@edu.tlu.vn |
 
 ---
 
