@@ -1,73 +1,124 @@
+# 01. CƠ CẤU NGUỒN LỰC (RBS) VÀ NĂNG LỰC THỰC TẾ CỦA NHÓM
 
-## 1. Thông Tin Chung Và Phương Pháp Áp Dụng
-
-- **Đề tài NCKH:** Xây dựng ứng dụng quản lý chi tiêu và cảnh báo vượt ngân sách cho sinh viên, đánh giá độ chính xác của các phương pháp dự báo chi tiêu đơn giản.
-- **Nhóm thực hiện:** `nhom12-66httt1` — Lớp học phần: `66HTTT1`
-- **Người thực hiện chính (R):** Nguyễn Thị Huyền Trang (MSV: `2451160839`) — Dev/QA
-- **Người phê duyệt (A):** Lê Thúy Hiền (MSV: `2451160773`) — Nhóm trưởng (PM)
-- **Tham vấn (C):** Ngô Thị Thu Lợi (MSV: `2451160806`) — Phân tích nghiệp vụ (BA)
-- **Công thức PERT áp dụng cho 100% gói WBS Cấp 3 (`1.1.1` – `1.6.3`):**
-  - Giá trị kỳ vọng (giờ công): `E = (O + 4*M + P) / 6` (với `O <= M <= P`)
-  - Độ lệch chuẩn (mức độ bất định): `sigma = (P - O) / 6`
-  - Các gói có `sigma >= 2.00` được gắn cờ **[Cảnh báo rủi ro tiến độ]** để theo dõi sát và ưu tiên dự phòng.
+* **Học phần:** Quản Lý Dự Án Công Nghệ Thông Tin (QLDACNTT)
+* **Đề tài NCKH:** Xây dựng ứng dụng quản lý chi tiêu & cảnh báo vượt ngân sách cho sinh viên, đánh giá độ chính xác của các phương pháp dự báo chi tiêu đơn giản
+* **Nhóm thực hiện:** `nhom12-66httt1` (Nhóm 12 – Lớp 66HTTT1)
+* **Giảng viên hướng dẫn:** Thầy Đỗ Oanh Cường
+* **Ràng buộc Baseline (Nhiệm vụ 01):** Thời gian `10 tuần` | Nhân sự `3 thành viên` | Quỹ giờ định mức `300 giờ công` | Ngân sách quy đổi `15.000.000 VNĐ`
 
 ---
 
-## 2. Bảng Ước Lượng PERT Cho 100% Gói Công Việc WBS Cấp 3 (Khớp 1-1 GitHub Issues)
+## 1. Cấu Trúc Phân Rã Nguồn Lực (Resource Breakdown Structure – RBS)
 
-| Mã WBS / `#Issue` | Gói công việc (Work Package) | Người phụ trách (`R/A`) | `O` (giờ) | `M` (giờ) | `P` (giờ) | `E` (giờ) | `sigma` (giờ) | Cơ sở ước lượng (Basis of Estimates) | Cảnh báo rủi ro |
-| :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| `1.1.1` | Khảo sát nhu cầu chi tiêu sinh viên | Lợi (BA) | 6 | 8 | 12 | **8.33** | 1.00 | Soạn Google Form khảo sát, thu thập & làm sạch dữ liệu phản hồi lớp `66HTTT1` | Bình thường |
-| `1.1.2` | Xây dựng Tổng quan, Mục tiêu SMART & Project Charter | Hiền (PM) | 6 | 8 | 10 | **8.00** | 0.67 | Soạn 2 tài liệu khởi tạo, rà soát 5 tiêu chí SMART và 6 bên liên quan | Bình thường |
-| `1.1.3` | Xác định Tuyên bố phạm vi dự án (`In/Out-of-Scope`) | Lợi (BA) | 6 | 8 | 12 | **8.33** | 1.00 | Phân định 6 nhóm In-Scope, 5 Out-of-Scope, ràng buộc & tiêu chí nghiệm thu | Bình thường |
-| `1.2.1` | Xây dựng cây WBS 3 cấp & Từ điển WBS | Hiền (PM) | 6 | 8 | 10 | **8.00** | 0.67 | Phân rã 6 giai đoạn, 19 gói việc cấp 3 (Quy tắc 100%) và viết Từ điển WBS | Bình thường |
-| `1.2.2` | Lập lịch biểu Gantt & Xác định đường găng | Hiền (PM) | 6 | 8 | 12 | **8.33** | 1.00 | Xác định phụ thuộc 19 gói việc trong khung 10 tuần trên Markdown & Excel | Bình thường |
-| `1.2.3` | Lập RACI, Kiểm soát phạm vi & Dự toán chi phí | Trang (Dev/QA) | 6 | 8 | 10 | **8.00** | 0.67 | Ánh xạ RACI 19 gói việc, quy trình Change Request 5 bước & dự toán 15 triệu | Bình thường |
-| `1.3.1` | Đặc tả yêu cầu nghiệp vụ và chức năng (`SRS`) | Lợi (BA) | 10 | 14 | 18 | **14.00** | 1.33 | Mô tả chi tiết Use Case cho 3 phân hệ: Thu/Chi, Cảnh báo `80%`/`100%`, Dự báo | Bình thường |
-| `1.3.2` | Thiết kế kiến trúc 3 tầng & REST API | Trang (Dev/QA) | 8 | 12 | 16 | **12.00** | 1.33 | Thiết kế kiến trúc Web–Python–SQLite và đặc tả các endpoint CRUD/Cảnh báo/Dự báo | Bình thường |
-| `1.3.3` | Thiết kế CSDL SQLite & Bộ dữ liệu mẫu 12 tháng | Trang (Dev/QA) | 10 | 14 | 20 | **14.33** | 1.67 | Thiết kế 4 bảng (`schema.sql`) và chuẩn hóa/làm sạch dữ liệu thu-chi 12 tháng | Trung bình |
-| `1.4.1` | Khởi tạo Database SQLite & Nạp dữ liệu thực nghiệm | Trang (Dev/QA) | 6 | 8 | 10 | **8.00** | 0.67 | Viết `init_db.py`, `db.py` và kiểm tra toàn vẹn khóa ngoại/dữ liệu 12 tháng | Bình thường |
-| `1.4.2` | Phát triển Backend API Thu/Chi & Cảnh báo ngân sách | Trang (Dev/QA) | 14 | 18 | 26 | **18.67** | 2.00 | Cài đặt `server.py`, `budget_service.py`, bộ lọc và 3 mức `OK`/`WARNING`/`EXCEEDED` | **Cao** |
-| `1.4.3` | Cài đặt Module Dự báo (`SMA`, `WMA`, `EMA`, `LR`) & Sai số | Trang (Dev/QA) | 16 | 22 | 32 | **22.67** | 2.67 | Lập trình 4 thuật toán + Walk-forward (`MAE`, `RMSE`, `MAPE`) theo tổng & danh mục | **Cao** |
-| `1.4.4` | Xây dựng Giao diện Web & Biểu đồ trực quan | Lợi (BA) + Trang (Dev/QA) | 18 | 24 | 32 | **24.33** | 2.33 | Dựng giao diện Web Responsive, thanh tiến độ ngân sách & biểu đồ so sánh 4 mô hình | **Cao** |
-| `1.5.1` | Kiểm thử chức năng CRUD & Ngưỡng cảnh báo `80%`/`100%` | Trang (Dev/QA) | 8 | 10 | 14 | **10.33** | 1.00 | Viết kịch bản tự động `test_app.py` (100% pass) và sửa lỗi (bug fixing) API | Bình thường |
-| `1.5.2` | Thực nghiệm đánh giá `MAE`, `RMSE`, `MAPE` của 4 mô hình | Hiền (PM) + Trang (Dev/QA) | 10 | 14 | 20 | **14.33** | 1.67 | Chạy Walk-forward trên chuỗi 12 tháng, xuất bảng xếp hạng và phân tích kết quả | Trung bình |
-| `1.5.3` | Thử nghiệm người dùng mẫu (`UAT`) & Khắc phục lỗi | Lợi (BA) + Trang (Dev/QA) | 8 | 12 | 18 | **12.33** | 1.67 | Cho sinh viên `66HTTT1` dùng thử, tổng hợp phản hồi và sửa lỗi (bug fixing) UI | Trung bình |
-| `1.6.1` | Quản lý rủi ro, Họp nhóm & Báo cáo tiến độ EVM | Trang (Dev/QA) + Hiền (PM) | 12 | 15 | 20 | **15.33** | 1.33 | Công việc xuyên suốt: họp nhóm 10 tuần (`1.5h/tuần`), cập nhật rủi ro & `PV/EV/AC/SPI/CPI` | Bình thường |
-| `1.6.2` | Biên soạn Báo cáo tổng kết NCKH & Slide bảo vệ | Hiền + Lợi + Trang | 16 | 20 | 28 | **20.67** | 2.00 | Tổng hợp hồ sơ QLDA, cơ sở lý thuyết, kết quả thực nghiệm (`baocao_doan.pdf`) & slide | **Cao** |
-| `1.6.3` | Đóng gói kho GitHub & Nghiệm thu sản phẩm | Hiền (PM) | 6 | 8 | 12 | **8.33** | 1.00 | Kiểm tra cấu trúc thư mục `nhom12-66httt1`, lịch sử commit, dọn tệp rác & nộp bài | Bình thường |
+Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển khai đồng thời bài toán phần mềm ứng dụng (Web Prototype Python + SQLite + HTML/CSS/JS) và bài toán nghiên cứu khoa học (đánh giá 4 mô hình dự báo chuỗi thời gian `SMA`, `WMA`, `EMA`, `Linear Regression`):
 
----
-
-## 3. Tổng Hợp Nỗ Lực Từ Dưới Lên (Bottom-Up Rollup Theo Milestone)
-
-| Mã WBS Cấp 2 | Giai đoạn / Milestone | Số gói việc | Tổng `E` (giờ công) | Tỷ trọng (%) |
-| :---: | :--- | :---: | :---: | :---: |
-| `1.1` | Khởi tạo & Xác định phạm vi | 3 | **24.66** | 10.1% |
-| `1.2` | Lập kế hoạch quản lý dự án | 3 | **24.33** | 10.0% |
-| `1.3` | Phân tích & Thiết kế hệ thống | 3 | **40.33** | 16.5% |
-| `1.4` | Phát triển sản phẩm & Thuật toán | 4 | **73.67** | 30.2% |
-| `1.5` | Kiểm thử & Đánh giá độ chính xác dự báo | 3 | **36.99** | 15.1% |
-| `1.6` | Giám sát, Tài liệu & Bàn giao NCKH | 3 | **44.33** | 18.1% |
-| | **TỔNG NỖ LỰC KỲ VỌNG CƠ SỞ (`Tổng E`)** | **19** | **244.31** | **100.0%** |
-| | **Quỹ dự phòng rủi ro (`Contingency Reserve` — 15% tổng `E`)** | — | **36.65** | — |
-| | **TỔNG NỖ LỰC DỰ KIẾN TOÀN DỰ ÁN** | **19** | **280.96** | *(Nằm trong quỹ `300 giờ` & `315 giờ` khả dụng)* |
+| Mã RBS | Nhóm nguồn lực | Thành phần chi tiết | Định lượng / Quy mô | Đơn vị đo |
+| :--- | :--- | :--- | :--- | :--- |
+| **RBS-1** | **Nhân lực (Human Resources)** |  |  |  |
+| RBS-1.1 | Trưởng nhóm / Project Manager (`PM`) | **Lê Thúy Hiền** (MSV: `2451160773`) – điều phối tiến độ, quản lý phạm vi, lập kế hoạch WBS/Gantt, thực nghiệm NCKH & tổng hợp báo cáo | `105,0` giờ khả dụng (10 tuần, `Focus Factor = 0,75`) | Giờ công (`person-hours`) |
+| RBS-1.2 | Phân tích nghiệp vụ (`BA`) | **Ngô Thị Thu Lợi** (MSV: `2451160806`) – khảo sát nhu cầu, đặc tả SRS, thiết kế giao diện UI/UX, tổ chức UAT & biên soạn báo cáo | `97,5` giờ khả dụng (10 tuần, `Focus Factor = 0,75`) | Giờ công (`person-hours`) |
+| RBS-1.3 | Lập trình & Kiểm thử (`Dev/QA Lead`) | **Nguyễn Thị Huyền Trang** (MSV: `2451160839`) – thiết kế kiến trúc & CSDL SQLite, lập trình Backend API, cài đặt 4 thuật toán dự báo, kiểm thử tự động `test_app.py`, quản trị rủi ro & EVM | `105,0` giờ khả dụng (10 tuần, `Focus Factor = 0,75`) | Giờ công (`person-hours`) |
+| **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** |  |  |  |
+| RBS-2.1 | Máy tính cá nhân của 3 thành viên | 03 Laptop cá nhân chạy cục bộ (Localhost) để lập trình Python, truy vấn SQLite, chạy kiểm thử và soạn thảo báo cáo | `3` máy (`8–16 GB RAM`, CPU đa nhân, không yêu cầu GPU rời) | Thiết bị / GB RAM |
+| RBS-2.2 | Môi trường Cloud / GPU | Không sử dụng GPU Cloud trả phí (Google Colab/Kaggle chỉ dự phòng nếu cần chạy đối chiếu nhanh; đề tài loại trừ Deep Learning nên CPU laptop đáp ứng 100%) | `0` giờ GPU thuê ngoài | Giờ GPU |
+| **RBS-3** | **Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)** |  |  |  |
+| RBS-3.1 | Công cụ lập trình & Quản lý dự án | Visual Studio Code, Python 3.x, SQLite3, Git, GitHub & GitHub Projects | `3` tài khoản cá nhân (miễn phí / bản giáo dục) | Tài khoản |
+| RBS-3.2 | Thư viện & Ngôn ngữ phát triển | Python standard library (`http.server`/`Flask` nhẹ, `sqlite3`, `math`, `statistics`, `unittest`/`pytest`), HTML5/CSS3/JavaScript thuần + thư viện biểu đồ JS nhẹ | Mã nguồn mở, không tốn phí bản quyền | Bộ thư viện |
+| RBS-3.3 | Công cụ tài liệu, khảo sát & họp nhóm | Google Forms (khảo sát nhu cầu & UAT sinh viên 66HTTT1), Markdown, công cụ xuất PDF (`baocao_doan.pdf`), Google Meet/Zalo | `3` tài khoản miễn phí | Tài khoản |
+| RBS-3.4 | API bên thứ ba | Không tích hợp Open Banking, ví điện tử hay LLM API trả phí (nằm trong danh sách Out-of-Scope) | `0` API trả phí | Token / Lượt gọi |
+| RBS-3.5 | Bộ dữ liệu NCKH | Tập dữ liệu chuỗi thời gian chi tiêu sinh viên chuẩn hóa `12 tháng` (tự thu thập/tổng hợp từ khảo sát ẩn danh & dữ liệu mẫu chuẩn hóa trong `seed_data.sql`) | `1` bộ dữ liệu (`12` tháng liên tục theo danh mục, `< 50 MB`) | Tháng / Dung lượng |
+| **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** |  |  |  |
+| RBS-4.1 | Chi phí trực tiếp (hạ tầng, API, tên miền, in ấn) | Công cụ/mã nguồn mở `0 VNĐ`; chi phí in ấn tài liệu/biên bản bảo vệ dự kiến `200.000 VNĐ` | `200.000` | VNĐ |
+| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo đơn giá thực hành QLDA CNTT trên quỹ định mức `300 giờ công` (cụ thể ở Tệp 02) | `~12.500.000 – 13.500.000` (trong trần `15.000.000`) | VNĐ |
+| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Tách riêng `10%–20%` trên tổng nỗ lực và chi phí dự toán để ứng phó rủi ro kỹ thuật/tiến độ | `10% – 20%` | % / VNĐ |
 
 ---
 
-## 4. Ước Lượng Tài Nguyên Phi Nhân Sự & Dự Toán Ngân Sách (RBS Nhóm 2, 3, 4)
+## 2. Hồ Sơ Nhân Lực & Ma Trận Kỹ Năng (Skill Matrix)
 
-| Nhóm RBS | Hạng mục cụ thể | Định mức / Số lượng | Đơn giá quy đổi | Thành tiền (VNĐ) | Ghi chú |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **RBS 1 — Nhân lực (quy đổi giả định)** | Giờ công thực hiện theo tổng `E` (Hiền, Lợi, Trang) | `244.31 giờ` | `50.000 VNĐ/giờ` | **12.215.500** | Quy đổi phục vụ thực hành lập dự toán CNTT |
-| **RBS 2 — Hạ tầng tính toán** | 03 Laptop cá nhân (CPU đa nhân, RAM 8–16 GB), chạy cục bộ | `03 máy` / `10 tuần` | `0 VNĐ` | **0** | Không thuê Cloud/GPU do thuật toán nhẹ |
-| **RBS 3 — Phần mềm & Dữ liệu** | Python 3, SQLite, VS Code, Git/GitHub Projects, bộ dữ liệu 12 tháng | `03 bộ` + `01 repo` + `01 dataset` | `0 VNĐ` | **0** | 100% phần mềm miễn phí / mã nguồn mở |
-| **RBS 4 — Chi phí trực tiếp** | In ấn phiếu khảo sát, tài liệu họp/UAT & đóng quyển `baocao_doan.pdf` | Trọn gói 10 tuần | `800.000 VNĐ` | **800.000** | Chi phí tiền mặt thực tế của nhóm |
-| | **Tổng chi phí cơ sở (trước dự phòng)** | | | **13.015.500** | |
-| **RBS 4 — Quỹ dự phòng (15%)** | Dự phòng rủi ro kỹ thuật, trượt tiến độ & phát sinh kiểm thử (`15%`) | `15%` × `13.015.500` | — | **1.952.325** | Tách riêng, chỉ giải ngân khi có CR hoặc rủi ro |
-| | **TỔNG DỰ TOÁN NGÂN SÁCH DỰ ÁN** | | | **14.967.825** | *(Đạt chuẩn trần `15.000.000 VNĐ`)* |
+### 2.1. Thông tin vai trò và mức độ tham gia
 
+| STT | Họ và tên | Mã SV | Tài khoản GitHub | Vai trò chính | Gói WBS phụ trách chính (theo RACI) |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| 1 | **Lê Thúy Hiền** | `2451160773` | `[Cập nhật GitHub ID]` | Project Manager (`PM`) | Chịu trách nhiệm duyệt (`A`) toàn bộ 19 gói; trực tiếp thực hiện (`A/R`) 1.1.2, 1.2.1, 1.2.2, 1.5.2, 1.6.2, 1.6.3 |
+| 2 | **Ngô Thị Thu Lợi** | `2451160806` | `[Cập nhật GitHub ID]` | Business Analyst (`BA`) | Trực tiếp thực hiện (`R`) 1.1.1, 1.1.3, 1.3.1, 1.4.4 (UI/UX), 1.5.3, phối hợp 1.6.2 |
+| 3 | **Nguyễn Thị Huyền Trang** | `2451160839` | `[Cập nhật GitHub ID]` | Dev / QA Lead | Trực tiếp thực hiện (`R` / `A/R`) 1.2.3, 1.3.2, 1.3.3, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.1, 1.5.2, 1.6.1 |
 
+### 2.2. Ma trận kỹ năng cốt lõi (Skill Matrix – Thang điểm 1 đến 5)
 
+**Quy ước thang điểm:** `1` = Mới biết cơ bản | `2` = Thực hiện được dưới sự hướng dẫn | `3` = Làm việc độc lập tốt | `4` = Thành thạo, xử lý được tình huống phức tạp | `5` = Chuyên sâu, có thể hướng dẫn người khác.
 
+| Mã kỹ năng | Nhóm kỹ năng cốt lõi của đề tài NCKH | Lê Thúy Hiền (PM) | Ngô Thị Thu Lợi (BA) | Nguyễn Thị Huyền Trang (Dev/QA) | Mức yêu cầu tối thiểu của đề tài | Nhận xét sơ bộ (Skill Gap / SPOF) |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| **SK-01** | Quản lý dự án (WBS, Gantt, RACI, EVM, Git/GitHub) | **4** | 3 | 3 | 3 | Đáp ứng tốt; PM làm chủ điều phối |
+| **SK-02** | Phân tích nghiệp vụ (Khảo sát, SRS, kịch bản UAT) | 3 | **4** | 2 | 3 | Đáp ứng tốt; BA phụ trách chính |
+| **SK-03** | Thiết kế CSDL & SQLite (`schema.sql`, `seed_data.sql`) | 2 | 2 | **4** | 3 | **Lưu ý SPOF:** Chỉ Trang đạt mức 4 |
+| **SK-04** | Lập trình Backend Python & REST API (`server.py`, `budget_service.py`) | 2 | 2 | **4** | 4 | **Skill Gap & SPOF:** Chỉ Trang đạt mức 4; Hiền/Lợi ở mức 2 |
+| **SK-05** | Thuật toán chuỗi thời gian & Đo sai số (SMA, WMA, EMA, Linear Regression, Walk-forward, MAE/RMSE/MAPE) | **3** | 2 | **3** | 3 | Mức trung bình–khá; cần tham vấn GVHD và dành giờ tự kiểm chứng công thức |
+| **SK-06** | Frontend Web Responsive (HTML/CSS/JS & Biểu đồ) | 2 | **3** | **3** | 3 | Lợi (UI/UX) + Trang (tích hợp JS) phối hợp tốt |
+| **SK-07** | Kiểm thử tự động (`test_app.py`) & Kiểm soát chất lượng | 2 | 3 | **4** | 3 | Trang chủ trì kiểm thử tự động; Lợi hỗ trợ test nghiệp vụ & UAT |
+| **SK-08** | Viết báo cáo khoa học NCKH & Thuyết trình (`baocao_doan.pdf`) | **4** | **4** | 3 | 4 | Đáp ứng tốt; Hiền & Lợi đồng chủ trì biên soạn |
 
+---
+
+## 3. Quỹ Giờ Khả Dụng Thực Tế (`Available Hours`)
+
+### 3.1. Giả định tính toán quỹ giờ (đã trừ lịch học, lịch thi và áp dụng Focus Factor)
+
+* **Thời gian thực hiện dự án:** `10 tuần` (Tuần 1 đến Tuần 10).
+* **Lịch bận cố định đã khấu trừ:** Lịch học chính khóa trên lớp (\~18–22 giờ/tuần), thời gian tự học các học phần khác, sinh hoạt cá nhân và **2 tuần cao điểm thi giữa kỳ (Tuần 5) & thi cuối kỳ (Tuần 10)**.
+* **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng **`0,75`** (nằm trong chuẩn `0,70–0,80`) để loại trừ thời gian chuyển đổi ngữ cảnh, đọc lại tài liệu và gián đoạn ngoài ý muốn.
+* **Công thức:**
+
+  $$
+  \text{Available Hours} = \text{Tổng giờ rảnh thô} \times \text{Focus Factor}
+  $$
+
+### 3.2. Bảng tổng hợp quỹ giờ khả dụng toàn dự án (10 tuần)
+
+| Thành viên | Vai trò | Số tuần thường (Tuần 1–4, 6–9) | Giờ rảnh / tuần thường | Số tuần thi (Tuần 5, 10) | Giờ rảnh / tuần thi | Tổng giờ rảnh thô (giờ) | Focus Factor | **Quỹ giờ khả dụng thực tế (`Available Hours`)** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Lê Thúy Hiền** | PM | 8 tuần | 15,0 h/tuần | 2 tuần | 10,0 h/tuần | 140,0 h | `0,75` | **`105,0 giờ`** |
+| **Ngô Thị Thu Lợi** | BA | 8 tuần | 14,0 h/tuần | 2 tuần | 9,0 h/tuần | 130,0 h | `0,75` | **`97,5 giờ`** |
+| **Nguyễn Thị Huyền Trang** | Dev/QA | 8 tuần | 15,0 h/tuần | 2 tuần | 10,0 h/tuần | 140,0 h | `0,75` | **`105,0 giờ`** |
+| **TỔNG TOÀN NHÓM** | — | **10 tuần** | — | — | — | **410,0 h** | **`0,75`** | **`307,5 giờ`** |
+
+> *Ghi chú:* Tổng quỹ giờ khả dụng thực tế `307,5 giờ` bám sát và bảo đảm tính khả thi cho ràng buộc định mức `300 giờ công` trong Project Baseline (Nhiệm vụ 01). Các thành viên kiểm tra lại lịch thi/bận cá nhân thực tế để hiệu chỉnh nếu có sai lệch.
+
+### 3.3. Phân bổ quỹ giờ khả dụng theo từng giai đoạn WBS (Milestone)
+
+Bảng dưới đây làm đầu vào trực tiếp để đối chiếu **Demand vs. Capacity (`Utilization %`)** theo từng giai đoạn trong Tệp 03:
+
+| Giai đoạn WBS | Thời gian | Loại tuần | Hiền (PM) | Lợi (BA) | Trang (Dev/QA) | Tổng quỹ giờ giai đoạn |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: |
+| **1.1 Khởi tạo & Xác định phạm vi** | Tuần 1–2 | 2 tuần thường | 22,50 h | 21,00 h | 22,50 h | **66,00 h** |
+| **1.2 Lập kế hoạch QLDA** | Tuần 3 | 1 tuần thường | 11,25 h | 10,50 h | 11,25 h | **33,00 h** |
+| **1.3 Phân tích & Thiết kế hệ thống** | Tuần 4–5 | 1 tuần thường + 1 tuần thi GK | 18,75 h | 17,25 h | 18,75 h | **54,75 h** |
+| **1.4 Phát triển sản phẩm & Thuật toán** | Tuần 6–8 | 3 tuần thường | 33,75 h | 31,50 h | 33,75 h | **99,00 h** |
+| **1.5 Kiểm thử & Thực nghiệm NCKH** | Tuần 9 | 1 tuần thường | 11,25 h | 10,50 h | 11,25 h | **33,00 h** |
+| **1.6 Giám sát, Tài liệu hóa & Bàn giao** | Tuần 10 *(+ rải đều Tuần 2–9)* | 1 tuần thi CK | 7,50 h | 6,75 h | 7,50 h | **21,75 h** |
+| **TỔNG CỘNG (10 TUẦN)** | **Tuần 1–10** | **8 thường + 2 thi** | **105,00 h** | **97,50 h** | **105,00 h** | **307,50 h** |
+
+*(Lưu ý: Gói `1.6.1` và `1.6.2` thực hiện rải đều từ Tuần 2 đến Tuần 10, khi đánh giá cân bằng tải ở Tệp 03 cần tính gộp quỹ giờ rải đều tương ứng theo từng tuần.)*
+
+---
+
+## 4. Hiện Trạng Hạ Tầng, Công Cụ & Dữ Liệu Hiện Có
+
+### 4.1. Thiết bị phần cứng cá nhân (Laptop)
+
+| Thành viên | Thiết bị | Cấu hình tham khảo *(nhóm xác nhận lại)* | Vai trò sử dụng trong dự án | Đánh giá đáp ứng |
+| :--- | :--- | :--- | :--- | :---: |
+| **Lê Thúy Hiền** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Quản lý GitHub Projects, chạy thử nghiệm script đánh giá mô hình, soạn báo cáo | Đáp ứng 100% |
+| **Ngô Thị Thu Lợi** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Thiết kế UI/UX, chạy trình duyệt kiểm thử UAT, biên soạn SRS & báo cáo | Đáp ứng 100% |
+| **Nguyễn Thị Huyền Trang** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Chạy Python Local Server, SQLite, cài đặt 4 thuật toán & chạy `test_app.py` | Đáp ứng 100% |
+
+### 4.2. Công cụ phần mềm, quản trị & nguồn dữ liệu
+
+| Hạng mục | Tên công cụ / Nguồn | Mục đích sử dụng | Chi phí | Trạng thái sẵn sàng |
+| :--- | :--- | :--- | :---: | :---: |
+| Quản lý mã nguồn & Tiến độ | Git, GitHub (`nhom12-66httt1`), GitHub Projects | Lưu trữ mã nguồn, phân rã Issues/Milestones, theo dõi Estimate & Target Date | `0 VNĐ` | Đã sẵn sàng từ Task 02 |
+| Môi trường phát triển (IDE) | Visual Studio Code + Python 3.x + SQLite3 | Lập trình `server.py`, `budget_service.py`, `forecasting.py`, `test_app.py`, HTML/CSS/JS | `0 VNĐ` | Đã cài đặt trên 3 máy |
+| Khảo sát & UAT | Google Forms, Google Sheets | Khảo sát nhu cầu sinh viên lớp 66HTTT1 (GĐ 1.1) và thu thập phản hồi UAT (GĐ 1.5) | `0 VNĐ` | Đã sẵn sàng |
+| Dữ liệu nghiên cứu | Bộ dữ liệu chi tiêu sinh viên `12 tháng` (`seed_data.sql`) | Huấn luyện & đánh giá Walk-forward 4 mô hình (`MAE`, `RMSE`, `MAPE`) | `0 VNĐ` | Xây dựng & chuẩn hóa ở GĐ 1.3 |
+| Tài liệu & Báo cáo | Markdown, LaTeX / Word → PDF (`baocao_doan.pdf`) | Lưu trữ hồ sơ QLDA trên GitHub và xuất báo cáo NCKH nộp Hội đồng | `0 VNĐ` | Đã sẵn sàng |
