@@ -34,6 +34,5 @@
 - **Hỗ trợ chéo (Cross-Functional Support):** PM và BA tham gia hỗ trợ kiểm thử tự động và chuẩn hóa dữ liệu mẫu `seed_data.sql`.
 
 ---
-
 ## 5. Kết Luận
 Kế hoạch nguồn lực của nhóm `nhom12-66httt1` hoàn toàn khả thi, kiểm soát chặt chẽ các điểm nghẽn và rủi ro SPOF, đảm bảo hoàn thành xuất sắc đề tài NCKH đúng hạn trong 10 tuần.
