@@ -1,0 +1,69 @@
+# 03. Phân công, cân bằng tải và mô phỏng Issue
+
+## 1. Phân công các tài liệu Task 02
+
+| Tài liệu | Người phụ trách chính | Phần việc |
+|---|---|---|
+| `01_cau_hinh_github_project.md` | Lê Thúy Hiền (PM) | Project URL/Public/access, Milestones, Fields/Status, cấu hình Views và rà soát cuối. Ngô Thị Thu Lợi soạn Labels và mẫu Issue; Nguyễn Thị Huyền Trang kiểm tra Fields và ảnh minh chứng. |
+| `02_bang_anh_xa_wbs_issues.md` | Ngô Thị Thu Lợi (BA) | Duy trì định dạng bảng và tổng hợp. Mỗi thành viên tự cập nhật dòng của các gói WBS mình là R; Hiền đối chiếu Issue link và hoàn thiện lần cuối. |
+| `03_phan_cong_va_can_bang_tai.md` | Nguyễn Thị Huyền Trang (Dev/QA) | Tính tải từ Estimate, ghi nhận chênh lệch/cách hỗ trợ. Lợi bổ sung bằng chứng Issue vòng đời và đánh giá nghiệp vụ CR; Hiền duyệt hai Issue review và ghi quyết định PM cho CR. |
+
+Mỗi thành viên phải tự cập nhật Issue/dòng ma trận thuộc phần mình phụ trách và có
+ít nhất một commit `[task02]` bằng tài khoản GitHub cá nhân. Không gộp các đóng góp
+của thành viên thành commit đứng tên một người.
+
+## 2. Thống kê và đánh giá tải WBS
+
+Số gói có R được đếm theo từng Assignee; Issue có nhiều R được tính cho mỗi người
+trong cột số Issue, nhưng Estimate của Issue được chia đều giữa các R **chỉ để
+ước lượng tải cá nhân**. Estimate lưu trên Project vẫn là tổng giờ của toàn Issue.
+
+| Thành viên | Vai trò | Số Issue có R | Estimate phân bổ xấp xỉ | Quỹ giờ khả dụng Task 01 | Nhận xét sơ bộ |
+|---|---|---:|---:|---:|---|
+| Lê Thúy Hiền (`lethuyhien02092006-netizen`) | PM | 6 | 46.72 giờ | 105.0 giờ | Còn khả năng hỗ trợ review/tài liệu; vẫn giữ vai trò A theo RACI. |
+| Ngô Thị Thu Lợi (`tluiho1`) | BA | 6 | 55.88 giờ | 97.5 giờ | Tải sơ bộ trong khả năng; phụ trách nghiệp vụ, SRS, UI/UX và UAT. |
+| Nguyễn Thị Huyền Trang (`neyuhchann161-art`) | Dev/QA | 12 | 141.72 giờ | 105.0 giờ | Cao hơn quỹ giờ khoảng 36.72 giờ; cần kế hoạch hỗ trợ chéo và theo dõi rủi ro SPOF. |
+| **Tổng** |  | **24 lượt R trên 19 Issue** | **244.31 giờ** | **307.5 giờ** | Tổng estimate cơ sở; quỹ dự phòng PERT 36.65 giờ không gán vào Estimate của từng Issue. |
+
+Phân bổ trên là phép chia tham khảo, không phải timesheet thực tế. Tài liệu Task 01
+đã nêu PM/BA hỗ trợ kiểm thử, chuẩn hóa dữ liệu và tài liệu hóa để giảm điểm nghẽn
+Dev/QA. Ghi rõ giờ hỗ trợ thực tế khi nhóm thống nhất; không đổi R/Assignee trái
+RACI chỉ để làm cho biểu đồ tải cân bằng. Nếu thay đổi người R, cập nhật RACI/WBS
+theo quy trình nhóm trước.
+
+## 3. Báo cáo mô phỏng vòng đời tối thiểu hai Issue
+
+Issue `#4` (WBS 1.2.2, Hiền) đang In Progress; Issue `#6` (WBS 1.3.1, Lợi)
+đang Todo. Cả hai chưa có bình luận trên GitHub tại thời điểm kiểm tra. Chỉ dùng
+làm minh chứng nếu nhóm thực sự thực hiện đủ vòng đời; không ghi là đã review
+hoặc hoàn thành trước khi có bình luận, commit và review thật.
+
+| Issue | Người R | Nhận việc/In Progress | Commit `Refs #id` (SHA/link) | Review/Checklist | Trạng thái cuối |
+|---|---|---|---|---|---|
+| [#4 — Lập lịch biểu Gantt](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/4) | Hiền | Đang In Progress; cần bình luận nhận việc | `[CẦN GHI SHA THẬT]` | `[CẦN LINK REVIEW VÀ CHECKLIST ĐÃ TICK]` | Cập nhật sau khi hoàn tất |
+| [#6 — Đặc tả SRS](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/6) | Lợi | Cần thực hiện | `[CẦN GHI SHA THẬT]` | `[CẦN LINK REVIEW VÀ CHECKLIST ĐÃ TICK]` | Cập nhật sau khi hoàn tất |
+
+Quy trình cho từng Issue: R bình luận nhận việc và chuyển In Progress → commit tài
+liệu có `Refs #<id>` → chuyển In Review và bình luận link commit/tệp → Hiền đối
+chiếu Acceptance Criteria, đánh dấu `- [x]` và phê duyệt → chuyển Done và đóng
+Issue. Chỉ điền SHA, link review và trạng thái sau khi thao tác thật.
+
+## 4. Change Request [CR-01]
+
+Trong 19 Issue WBS hiện có chưa thấy Issue Change Request. Đề xuất tình huống mô
+phỏng để nhóm xem xét:
+
+- **Tiêu đề dự kiến:** `[CR-01] Tích hợp đồng bộ giao dịch từ ngân hàng`
+- **Nguồn phát sinh/mô tả:** Đề xuất phát sinh yêu cầu đồng bộ giao dịch từ ngân hàng.
+- **Tác động:** Thêm tích hợp API và yêu cầu bảo mật; có thể làm tăng phạm vi,
+  thời lượng phát triển/kiểm thử và nhu cầu nhân lực.
+- **Phương án đề xuất:** Từ chối trong giai đoạn hiện tại, giữ nội dung làm hướng
+  phát triển tương lai. Hạng mục Open Banking đã được nêu là Out-of-Scope trong
+  Tuyên bố phạm vi.
+- **Quyết định PM:** `[CHỜ NHÓM/PM XÁC NHẬN TRƯỚC KHI ĐĂNG]`
+- **Issue link và kết quả đóng:** `[CẦN ĐIỀN SAU KHI TẠO ISSUE VÀ XỬ LÝ THẬT]`
+
+Nếu PM phê duyệt phương án từ chối, tạo Issue với nhãn `type:change-request` và
+`out-of-scope`, ghi quyết định/lý do trong bình luận rồi chọn **Close as not
+planned**. Task 01 đã có các mục lịch sử mang mã CR-01/CR-02; khi tạo Issue Task
+02, ghi rõ đây là CR mô phỏng của Task 02, không sửa lịch sử cũ.

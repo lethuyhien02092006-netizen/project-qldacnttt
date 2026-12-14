@@ -40,9 +40,9 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 
 | STT | Họ và tên | Mã SV | Tài khoản GitHub | Vai trò chính | Gói WBS phụ trách chính (theo RACI) |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Lê Thúy Hiền** | `2451160773` | `[Cập nhật GitHub ID]` | Project Manager (`PM`) | Chịu trách nhiệm duyệt (`A`) toàn bộ 19 gói; trực tiếp thực hiện (`A/R`) 1.1.2, 1.2.1, 1.2.2, 1.5.2, 1.6.2, 1.6.3 |
-| 2 | **Ngô Thị Thu Lợi** | `2451160806` | `[Cập nhật GitHub ID]` | Business Analyst (`BA`) | Trực tiếp thực hiện (`R`) 1.1.1, 1.1.3, 1.3.1, 1.4.4 (UI/UX), 1.5.3, phối hợp 1.6.2 |
-| 3 | **Nguyễn Thị Huyền Trang** | `2451160839` | `[Cập nhật GitHub ID]` | Dev / QA Lead | Trực tiếp thực hiện (`R` / `A/R`) 1.2.3, 1.3.2, 1.3.3, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.1, 1.5.2, 1.6.1 |
+| 1 | **Lê Thúy Hiền** | `2451160773` | `lethuyhien02092006-netizen` | Project Manager (`PM`) | Chịu trách nhiệm duyệt (`A`) toàn bộ 19 gói; trực tiếp thực hiện (`A/R`) 1.1.2, 1.2.1, 1.2.2, 1.5.2, 1.6.2, 1.6.3 |
+| 2 | **Ngô Thị Thu Lợi** | `2451160806` | `tluiho1` | Business Analyst (`BA`) | Trực tiếp thực hiện (`R`) 1.1.1, 1.1.3, 1.3.1, 1.4.4 (UI/UX), 1.5.3, phối hợp 1.6.2 |
+| 3 | **Nguyễn Thị Huyền Trang** | `2451160839` | `neyuhchann161-art` | Dev / QA Lead | Trực tiếp thực hiện (`R` / `A/R`) 1.2.3, 1.3.2, 1.3.3, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.5.1, 1.5.2, 1.6.1 |
 
 ### 2.2. Ma trận kỹ năng cốt lõi (Skill Matrix – Thang điểm 1 đến 5)
 
