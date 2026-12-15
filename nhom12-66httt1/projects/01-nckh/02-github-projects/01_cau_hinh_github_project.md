@@ -16,17 +16,21 @@ GitHub có 19 Issue WBS trong kho. Danh sách số Issue và Assignee được g
 
 ## 2. Milestones
 
-Mỗi giai đoạn WBS cấp 2 là một Milestone. Ngày due date phải lấy từ lịch nhóm
-đã thống nhất; hồ sơ hiện có mốc tuần nhưng chưa có ngày lịch để điền chính xác.
+Mỗi giai đoạn WBS cấp 2 là một Milestone. Lịch 10 tuần được quy đổi theo ngày
+bắt đầu Tuần 1 là **02/11/2026** (thứ Hai), phù hợp với ngày Start Date đang
+hiển thị cho Issue đầu tiên trong ảnh GitHub Project. Mỗi tuần tính từ thứ Hai
+đến Chủ nhật; due date của milestone là ngày Chủ nhật cuối cùng của tuần cuối
+của giai đoạn. Đây là ngày quy đổi từ kế hoạch tuần trong Task 01, không phải
+ngày due date đã xác minh trên cài đặt Milestone GitHub.
 
 | WBS | Tên Milestone | Due date |
 |---|---|---|
-| 1.1 | Khởi tạo & Xác định phạm vi | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
-| 1.2 | Lập kế hoạch quản lý dự án | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
-| 1.3 | Phân tích & Thiết kế hệ thống | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
-| 1.4 | Phát triển sản phẩm & Thuật toán | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
-| 1.5 | Kiểm thử & Đánh giá độ chính xác dự báo | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
-| 1.6 | Giám sát, Tài liệu & Bàn giao NCKH | `[CẦN ĐIỀN THEO LỊCH NHÓM]` |
+| 1.1 | Khởi tạo & Xác định phạm vi | 2026-11-15 (Tuần 2) |
+| 1.2 | Lập kế hoạch quản lý dự án | 2026-11-22 (Tuần 3) |
+| 1.3 | Phân tích & Thiết kế hệ thống | 2026-12-06 (Tuần 5) |
+| 1.4 | Phát triển sản phẩm & Thuật toán | 2026-12-27 (Tuần 8) |
+| 1.5 | Kiểm thử & Đánh giá độ chính xác dự báo | 2027-01-03 (Tuần 9) |
+| 1.6 | Giám sát, Tài liệu & Bàn giao NCKH | 2027-01-10 (Tuần 10) |
 
 ## 3. Labels
 
