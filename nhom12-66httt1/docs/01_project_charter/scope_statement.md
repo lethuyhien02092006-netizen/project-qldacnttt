@@ -69,3 +69,6 @@ Tài liệu này xác định ranh giới phạm vi sản phẩm (Product Scope)
 2. Toàn bộ tài liệu quản lý dự án đầy đủ, logic nhất quán giữa WBS, Gantt, chi phí, nhân lực và rủi ro.
 3. Ứng dụng demo khởi chạy được bằng một lệnh đơn giản trên môi trường Python 3 chuẩn mà không lỗi.
 4. Kết quả đánh giá 4 phương pháp dự báo hiển thị đầy đủ giá trị `MAE`, `RMSE`, `MAPE` và biểu đồ so sánh rõ ràng.
+5. CRUD thu/chi, lọc dữ liệu theo tháng/danh mục/từ khóa hoạt động chính xác.
+6. Giao diện responsive hiển thị đầy đủ trên máy tính và điện thoại.
+7. Walk-forward validation được thực hiện với dữ liệu 12 tháng; MAPE được xử lý hợp lý khi giá trị thực tế bằng 0.
