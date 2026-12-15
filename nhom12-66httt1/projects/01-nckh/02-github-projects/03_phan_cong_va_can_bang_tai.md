@@ -18,12 +18,12 @@ Số gói có R được đếm theo từng Assignee; Issue có nhiều R đư�
 trong cột số Issue, nhưng Estimate của Issue được chia đều giữa các R **chỉ để
 ước lượng tải cá nhân**. Estimate lưu trên Project vẫn là tổng giờ của toàn Issue.
 
-| Thành viên | Vai trò | Số Issue có R | Estimate phân bổ xấp xỉ | Quỹ giờ khả dụng Task 01 | Nhận xét sơ bộ |
+| Thành viên | Vai trò | Số Issue có R | Estimate phân bổ xấp xỉ | Quỹ giờ khả dụng Task 03 | Nhận xét sơ bộ |
 |---|---|---:|---:|---:|---|
 | Lê Thúy Hiền (`lethuyhien02092006-netizen`) | PM | 6 | 46.72 giờ | 105.0 giờ | Còn khả năng hỗ trợ review/tài liệu; vẫn giữ vai trò A theo RACI. |
 | Ngô Thị Thu Lợi (`tluiho1`) | BA | 6 | 55.88 giờ | 97.5 giờ | Tải sơ bộ trong khả năng; phụ trách nghiệp vụ, SRS, UI/UX và UAT. |
 | Nguyễn Thị Huyền Trang (`neyuhchann161-art`) | Dev/QA | 12 | 141.72 giờ | 105.0 giờ | Cao hơn quỹ giờ khoảng 36.72 giờ; cần kế hoạch hỗ trợ chéo và theo dõi rủi ro SPOF. |
-| **Tổng** |  | **24 lượt R trên 19 Issue** | **244.31 giờ** | **307.5 giờ** | Tổng estimate cơ sở; quỹ dự phòng PERT 36.65 giờ không gán vào Estimate của từng Issue. |
+| **Tổng** |  | **24 lượt R trên 19 Issue** | **244.31 giờ** | **307.5 giờ** | Tổng estimate cơ sở; quỹ dự phòng PERT 36.65 giờ không gán vào Estimate của từng Issue. | 
 
 Phân bổ trên là phép chia tham khảo, không phải timesheet thực tế. Tài liệu Task 01
 đã nêu PM/BA hỗ trợ kiểm thử, chuẩn hóa dữ liệu và tài liệu hóa để giảm điểm nghẽn
@@ -31,12 +31,28 @@ Dev/QA. Ghi rõ giờ hỗ trợ thực tế khi nhóm thống nhất; không đ
 RACI chỉ để làm cho biểu đồ tải cân bằng. Nếu thay đổi người R, cập nhật RACI/WBS
 theo quy trình nhóm trước.
 
+### 2.1. Kế hoạch hỗ trợ chéo để cân bằng tải cho Dev/QA
+
+Do tổng Estimate phân bổ của Trang là **141.72 giờ** (vượt **+36.72 giờ**, tương đương **135.0%** quỹ giờ khả dụng `105.0 giờ`) và tập trung cao ở giai đoạn `1.4` (rủi ro SPOF về Python Backend & SQLite), nhóm thống nhất giữ nguyên `R/Assignee` theo RACI và điều phối giờ hỗ trợ thực tế như sau:
+
+| Mã WBS (`#Issue`) | Gói công việc | Estimate phân bổ gốc của Trang | Người hỗ trợ thêm | Phần việc hỗ trợ cụ thể | Giờ hỗ trợ dự kiến | Tải thực tế của Trang sau cân bằng |
+| :--- | :--- | :---: | :--- | :--- | :---: | :---: |
+| `1.3.3` (`#8`) | Thiết kế CSDL & Dữ liệu mẫu 12 tháng | 14.33 giờ | **Ngô Thị Thu Lợi** | Thu thập, làm sạch và chuẩn hóa bộ dữ liệu chi tiêu 12 tháng đầu vào | -6.00 giờ | 8.33 giờ |
+| `1.4.4` (`#12`) | Giao diện Web & Biểu đồ trực quan | 12.17 giờ | **Ngô Thị Thu Lợi** | Phụ trách chính HTML/CSS/UX và bố cục biểu đồ; Trang chỉ ghép API JS | -6.00 giờ | 6.17 giờ |
+| `1.5.1` (`#13`) | Kiểm thử chức năng & Cảnh báo 80%/100% | 10.33 giờ | **Ngô Thị Thu Lợi** | Viết kịch bản test nghiệp vụ & kiểm thử thủ công trên trình duyệt | -4.00 giờ | 6.33 giờ |
+| `1.5.2` (`#14`) | Đánh giá MAE, RMSE, MAPE của 4 mô hình | 7.17 giờ | **Lê Thúy Hiền** | Tổng hợp bảng so sánh số liệu và viết phần phân tích kết quả NCKH | -4.00 giờ | 3.17 giờ |
+| `1.5.3` (`#15`) | Thử nghiệm người dùng mẫu (UAT) | 6.17 giờ | **Ngô Thị Thu Lợi** | Điều phối sinh viên dùng thử, tổng hợp phiếu phản hồi UAT | -3.00 giờ | 3.17 giờ |
+| `1.6.1` (`#16`) | Quản lý rủi ro, Họp nhóm & Báo cáo EVM | 15.33 giờ | **Lê Thúy Hiền** | Chủ trì họp tuần, ghi biên bản và tổng hợp bảng chỉ số EVM | -9.00 giờ | 6.33 giờ |
+| `1.6.2` (`#17`) | Biên soạn Báo cáo tổng kết NCKH | 6.89 giờ | **Hiền (-3.0h) & Lợi (-2.0h)** | Biên tập phần lớn báo cáo tổng kết; Trang viết phần kiến trúc & thuật toán | -5.00 giờ | 1.89 giờ |
+
+**Tổng hợp tải sau cân bằng (dự kiến):**
+- **Lê Thúy Hiền (PM):** `46.72 + 16.00 = 62.72 giờ` / `105.0 giờ` (**59.7%** công suất — còn `42.28 giờ` dự phòng review, điều phối).
+- **Ngô Thị Thu Lợi (BA):** `55.88 + 21.00 = 76.88 giờ` / `97.5 giờ` (**78.9%** công suất).
+- **Nguyễn Thị Huyền Trang (Dev/QA):** `141.72 - 37.00 = 104.72 giờ` / `105.0 giờ` (**99.7%** công suất — hết quá tải).
+
 ## 3. Báo cáo mô phỏng vòng đời tối thiểu hai Issue
 
-Issue `#4` (WBS 1.2.2, Hiền) đang In Progress; Issue `#6` (WBS 1.3.1, Lợi)
-đang Todo. Cả hai chưa có bình luận trên GitHub tại thời điểm kiểm tra. Chỉ dùng
-làm minh chứng nếu nhóm thực sự thực hiện đủ vòng đời; không ghi là đã review
-hoặc hoàn thành trước khi có bình luận, commit và review thật.
+Issue `#7` (WBS 1.2.2, Hiền) đang In Progress; Issue `#6` (WBS 1.3.1, Lợi) đang Todo; Issue `#7` (WBS 1.6.1, Trang) đang In progress. Cả 3 chưa có bình luận trên GitHub tại thời điểm kiểm tra. Chỉ dùng làm minh chứng nếu nhóm thực sự thực hiện đủ vòng đời; không ghi là đã review hoặc hoàn thành trước khi có bình luận, commit và review thật.
 
 | Issue | Người R | Nhận việc/In Progress | Commit `Refs #id` (SHA/link) | Review/Checklist | Trạng thái cuối |
 |---|---|---|---|---|---|
