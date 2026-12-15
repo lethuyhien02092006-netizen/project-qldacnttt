@@ -59,7 +59,6 @@ Nhóm thực hiện đối chiếu vòng đời trên hai Issue thực tế tron
 | [#2 — Xây dựng Tổng quan, Mục tiêu SMART & Project Charter](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/2) | Hiền (`lethuyhien02092006-netizen`) | Đã giao Assignee & xử lý trên Project | [`6652831`](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/commit/6652831d75ad0f77804f4e53f61c66cf35cb25e4) (`Refs #2`) | Đã tick `4/4` Acceptance Criteria (xem `images/issue_review_sample.png`) | `Done` (`Closed as completed`) |
 | [#16 — Quản lý rủi ro, Họp nhóm & Báo cáo tiến độ EVM](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16) | Trang (`neyuhchann161-art`) | [Bình luận nhận việc](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16#issuecomment-7736024949) & chuyển `In Progress` | [`b18a68f`](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/commit/b18a68f) (`Refs #16`) | [Báo cáo In Review](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16#issuecomment-7736221115) — `3/3` Acceptance Criteria (đã cập nhật `R09` vào `risk_register.md`, commit `Refs #16`, chuyển `In Review`) | `In Review` |
 
-
 ## 4. Change Request [CR-01]
 
 - **Tiêu đề dự kiến:** `[CR-01] Tích hợp đồng bộ giao dịch từ ngân hàng`
