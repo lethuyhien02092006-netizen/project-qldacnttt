@@ -2,11 +2,12 @@
 
 ## Ghi chú kiểm tra
 
-- Đã đối chiếu kho Fork: có đủ 19 Issue WBS, gồm 14 Issue đang mở và 5 Issue
-  đang đóng.
-- Số Issue và Assignee bên dưới là dữ liệu đọc từ kho tại ngày 14/12/2026.
-- Tên Issue hiện trên GitHub đang có dạng `[1.x.y] ...`; cần sửa trực tiếp
-  từng tiêu đề thành `[WBS-1.x.y] ...` theo yêu cầu bài.
+- Đã đối chiếu kho Fork ngày 15/12/2026: có đủ 19 Issue WBS, gồm 15 Issue
+  đang mở và 4 Issue đang đóng.
+- Số Issue, tiêu đề và Assignee bên dưới là dữ liệu đọc từ kho tại ngày
+  15/12/2026.
+- Tiêu đề cả 19 Issue trên GitHub đã có dạng `[WBS-1.x.y] ...` theo yêu cầu
+  bài.
 - `Open/Closed` là trạng thái Issue trên GitHub. Project Status được đối chiếu
   từ ảnh Board/Table hiện có: Done 5, In progress 3, In Review 0, Todo 11.
   Các trạng thái từng Issue cần xác nhận lại nếu Project đã thay đổi sau ảnh.
@@ -33,7 +34,7 @@
 | 1.5.1 | Kiểm thử chức năng CRUD & Ngưỡng cảnh báo 80% / 100% | [#13](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/13) | 1.5 | `neyuhchann161-art` | 10.33 | Tuần 9 | Cần điền | Cần điền | Cần PM xác nhận | Open / Todo |
 | 1.5.2 | Thực nghiệm đánh giá MAE, RMSE, MAPE của 4 mô hình | [#14](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/14) | 1.5 | `lethuyhien02092006-netizen`, `neyuhchann161-art` | 14.33 | Tuần 9 | Cần điền | Cần điền | Cần PM xác nhận | Open / Todo |
 | 1.5.3 | Thử nghiệm người dùng mẫu (UAT) & Khắc phục lỗi | [#15](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/15) | 1.5 | `tluiho1`, `neyuhchann161-art` | 12.33 | Tuần 9 | Cần điền | Cần điền | Cần PM xác nhận | Open / Todo |
-| 1.6.1 | Quản lý rủi ro, Họp nhóm & Báo cáo tiến độ EVM | [#16](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16) | 1.6 | `neyuhchann161-art` | 15.33 | Tuần 2–10 | Cần điền | Cần điền | Công việc xuyên suốt | Open / In Progress |
+| 1.6.1 | Quản lý rủi ro, Họp nhóm & Báo cáo tiến độ EVM | [#16](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16) | 1.6 | `neyuhchann161-art` | 15.33 | Tuần 2–10 | Cần điền | Cần điền | Công việc xuyên suốt | Closed / In Progress |
 | 1.6.2 | Biên soạn Báo cáo tổng kết đề tài NCKH | [#17](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/17) | 1.6 | `lethuyhien02092006-netizen`, `tluiho1`, `neyuhchann161-art` | 20.67 | Tuần 2–10 | Cần điền | Cần điền | Cần PM xác nhận | Open / Todo |
 | 1.6.3 | Đóng gói kho GitHub & Nghiệm thu sản phẩm | [#18](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/18) | 1.6 | `lethuyhien02092006-netizen` | 8.33 | Tuần 10 | Cần điền | Cần điền | Cần PM xác nhận | Open / Todo |
 
