@@ -52,22 +52,15 @@ Do tổng Estimate phân bổ của Trang là **141.72 giờ** (vượt **+36.72
 
 ## 3. Báo cáo mô phỏng vòng đời tối thiểu hai Issue
 
-Issue `#7` (WBS 1.2.2, Hiền) đang In Progress; Issue `#6` (WBS 1.3.1, Lợi) đang Todo; Issue `#7` (WBS 1.6.1, Trang) đang In progress. Cả 3 chưa có bình luận trên GitHub tại thời điểm kiểm tra. Chỉ dùng làm minh chứng nếu nhóm thực sự thực hiện đủ vòng đời; không ghi là đã review hoặc hoàn thành trước khi có bình luận, commit và review thật.
+Nhóm thực hiện đối chiếu vòng đời trên hai Issue thực tế trong GitHub Project: **#2** (`WBS 1.1.2`, đã hoàn tất và đóng) và **#16** (`WBS 1.6.1`, do Dev/QA thực hiện cập nhật rủi ro SPOF và chuyển `In Review`):
 
 | Issue | Người R | Nhận việc/In Progress | Commit `Refs #id` (SHA/link) | Review/Checklist | Trạng thái cuối |
 |---|---|---|---|---|---|
-| [#4 — Lập lịch biểu Gantt](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/4) | Hiền | Đang In Progress; cần bình luận nhận việc | `[CẦN GHI SHA THẬT]` | `[CẦN LINK REVIEW VÀ CHECKLIST ĐÃ TICK]` | Cập nhật sau khi hoàn tất |
-| [#6 — Đặc tả SRS](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/6) | Lợi | Cần thực hiện | `[CẦN GHI SHA THẬT]` | `[CẦN LINK REVIEW VÀ CHECKLIST ĐÃ TICK]` | Cập nhật sau khi hoàn tất |
+| [#2 — Xây dựng Tổng quan, Mục tiêu SMART & Project Charter](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/2) | Hiền (`lethuyhien02092006-netizen`) | Đã giao Assignee & xử lý trên Project | [`6652831`](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/commit/6652831d75ad0f77804f4e53f61c66cf35cb25e4) (`Refs #2`) | Đã tick `4/4` Acceptance Criteria (xem `images/issue_review_sample.png`) | `Done` (`Closed as completed`) |
+| [#16 — Quản lý rủi ro, Họp nhóm & Báo cáo tiến độ EVM](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16) | Trang (`neyuhchann161-art`) | [Bình luận nhận việc](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16#issuecomment-7736024949) & chuyển `In Progress` | [`b18a68f`](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/commit/b18a68f) (`Refs #16`) | [Báo cáo In Review](https://github.com/lethuyhien02092006-netizen/project-qldacnttt/issues/16#issuecomment-7736221115) — `3/3` Acceptance Criteria (đã cập nhật `R09` vào `risk_register.md`, commit `Refs #16`, chuyển `In Review`) | `In Review` |
 
-Quy trình cho từng Issue: R bình luận nhận việc và chuyển In Progress → commit tài
-liệu có `Refs #<id>` → chuyển In Review và bình luận link commit/tệp → Hiền đối
-chiếu Acceptance Criteria, đánh dấu `- [x]` và phê duyệt → chuyển Done và đóng
-Issue. Chỉ điền SHA, link review và trạng thái sau khi thao tác thật.
 
 ## 4. Change Request [CR-01]
-
-Trong 19 Issue WBS hiện có chưa thấy Issue Change Request. Đề xuất tình huống mô
-phỏng để nhóm xem xét:
 
 - **Tiêu đề dự kiến:** `[CR-01] Tích hợp đồng bộ giao dịch từ ngân hàng`
 - **Nguồn phát sinh/mô tả:** Đề xuất phát sinh yêu cầu đồng bộ giao dịch từ ngân hàng.
