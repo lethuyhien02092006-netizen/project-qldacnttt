@@ -19,18 +19,18 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | RBS-1.2 | Phân tích nghiệp vụ (`BA`) | **Ngô Thị Thu Lợi** (MSV: `2451160806`) – khảo sát nhu cầu, đặc tả SRS, thiết kế giao diện UI/UX, tổ chức UAT & biên soạn báo cáo | `97,5` giờ khả dụng (10 tuần, `Focus Factor = 0,75`) | Giờ công (`person-hours`) |
 | RBS-1.3 | Lập trình & Kiểm thử (`Dev/QA Lead`) | **Nguyễn Thị Huyền Trang** (MSV: `2451160839`) – thiết kế kiến trúc & CSDL SQLite, lập trình Backend API, cài đặt 4 thuật toán dự báo, kiểm thử tự động `test_app.py`, quản trị rủi ro & EVM | `105,0` giờ khả dụng (10 tuần, `Focus Factor = 0,75`) | Giờ công (`person-hours`) |
 | **RBS-2** | **Hạ tầng tính toán & Thiết bị (Hardware / Compute)** |  |  |  |
-| RBS-2.1 | Máy tính cá nhân của 3 thành viên | 03 Laptop cá nhân chạy cục bộ (Localhost) để lập trình Python, truy vấn SQLite, chạy kiểm thử và soạn thảo báo cáo | `3` máy (`8–16 GB RAM`, CPU đa nhân, không yêu cầu GPU rời) | Thiết bị / GB RAM |
+| RBS-2.1 | Máy tính cá nhân của 3 thành viên | 03 Laptop cá nhân chạy cục bộ (Localhost) để lập trình Python, truy vấn SQLite, chạy kiểm thử và soạn thảo báo cáo | `3` máy (`8–16 GB RAM`, CPU đa nhân, không yêu cầu GPU rời) | Máy tính |
 | RBS-2.2 | Môi trường Cloud / GPU | Không sử dụng GPU Cloud trả phí (Google Colab/Kaggle chỉ dự phòng nếu cần chạy đối chiếu nhanh; đề tài loại trừ Deep Learning nên CPU laptop đáp ứng 100%) | `0` giờ GPU thuê ngoài | Giờ GPU |
 | **RBS-3** | **Phần mềm, Công cụ & Dữ liệu (Software, APIs & Data)** |  |  |  |
 | RBS-3.1 | Công cụ lập trình & Quản lý dự án | Visual Studio Code, Python 3.x, SQLite3, Git, GitHub & GitHub Projects | `3` tài khoản cá nhân (miễn phí / bản giáo dục) | Tài khoản |
-| RBS-3.2 | Thư viện & Ngôn ngữ phát triển | Python standard library (`http.server`/`Flask` nhẹ, `sqlite3`, `math`, `statistics`, `unittest`/`pytest`), HTML5/CSS3/JavaScript thuần + thư viện biểu đồ JS nhẹ | Mã nguồn mở, không tốn phí bản quyền | Bộ thư viện |
+| RBS-3.2 | Thư viện & Ngôn ngữ phát triển | Python standard library (`http.server`, `sqlite3`, `math`, `statistics`, `unittest`) và thư viện kiểm thử tùy chọn (`pytest`); có thể dùng Flask nếu được chọn làm web framework; HTML5/CSS3/JavaScript thuần + thư viện biểu đồ JS nhẹ | Mã nguồn mở, không tốn phí bản quyền | Bộ thư viện |
 | RBS-3.3 | Công cụ tài liệu, khảo sát & họp nhóm | Google Forms (khảo sát nhu cầu & UAT sinh viên 66HTTT1), Markdown, công cụ xuất PDF (`baocao_doan.pdf`), Google Meet/Zalo | `3` tài khoản miễn phí | Tài khoản |
 | RBS-3.4 | API bên thứ ba | Không tích hợp Open Banking, ví điện tử hay LLM API trả phí (nằm trong danh sách Out-of-Scope) | `0` API trả phí | Token / Lượt gọi |
 | RBS-3.5 | Bộ dữ liệu NCKH | Tập dữ liệu chuỗi thời gian chi tiêu sinh viên chuẩn hóa `12 tháng` (tự thu thập/tổng hợp từ khảo sát ẩn danh & dữ liệu mẫu chuẩn hóa trong `seed_data.sql`) | `1` bộ dữ liệu (`12` tháng liên tục theo danh mục, `< 50 MB`) | Tháng / Dung lượng |
 | **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** |  |  |  |
 | RBS-4.1 | Chi phí trực tiếp (hạ tầng, API, tên miền, in ấn) | Công cụ/mã nguồn mở `0 VNĐ`; chi phí in ấn tài liệu/biên bản bảo vệ dự kiến `200.000 VNĐ` | `200.000` | VNĐ |
-| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo đơn giá thực hành QLDA CNTT trên quỹ định mức `300 giờ công` (cụ thể ở Tệp 02) | `~12.500.000 – 13.500.000` (trong trần `15.000.000`) | VNĐ |
-| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Tách riêng `10%–20%` trên tổng nỗ lực và chi phí dự toán để ứng phó rủi ro kỹ thuật/tiến độ | `10% – 20%` | % / VNĐ |
+| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo tổng nỗ lực cơ sở `244,31 giờ` và đơn giá `52.000 VNĐ/giờ` trong Tệp 02 | `12.704.120` | VNĐ |
+| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Dự phòng `15%` trên tổng chi phí cơ sở và tổng nỗ lực cơ sở theo Tệp 02 để ứng phó rủi ro kỹ thuật/tiến độ | `15%` (`36,65 giờ`; `1.935.618 VNĐ`) | % / giờ / VNĐ |
 
 ---
 
@@ -83,23 +83,23 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | **Nguyễn Thị Huyền Trang** | Dev/QA | 8 tuần | 15,0 h/tuần | 2 tuần | 10,0 h/tuần | 140,0 h | `0,75` | **`105,0 giờ`** |
 | **TỔNG TOÀN NHÓM** | — | **10 tuần** | — | — | — | **410,0 h** | **`0,75`** | **`307,5 giờ`** |
 
-> *Ghi chú:* Tổng quỹ giờ khả dụng thực tế `307,5 giờ` bám sát và bảo đảm tính khả thi cho ràng buộc định mức `300 giờ công` trong Project Baseline (Nhiệm vụ 01). Các thành viên kiểm tra lại lịch thi/bận cá nhân thực tế để hiệu chỉnh nếu có sai lệch.
+> *Ghi chú:* `300 giờ công` là trần nỗ lực theo Project Baseline; `307,5 giờ` là năng lực khả dụng ước tính, không thay thế trần này. Theo Tệp 02, nhu cầu dự kiến gồm dự phòng là `280,96 giờ`, thấp hơn trần `300 giờ` là `19,04 giờ` và thấp hơn năng lực khả dụng là `26,54 giờ`. Đây là ước tính dựa trên lịch bận giả định; các thành viên cần kiểm tra lịch học/thi cá nhân để hiệu chỉnh nếu có sai lệch.
 
-### 3.3. Phân bổ quỹ giờ khả dụng theo từng giai đoạn WBS (Milestone)
+### 3.3. Phân bổ quỹ giờ khả dụng theo giai đoạn thời gian
 
-Bảng dưới đây làm đầu vào trực tiếp để đối chiếu **Demand vs. Capacity (`Utilization %`)** theo từng giai đoạn trong Tệp 03:
+Bảng dưới đây phân bổ **Capacity theo các giai đoạn thời gian** để đối chiếu **Demand vs. Capacity (`Utilization %`)** trong Tệp 03; các giai đoạn 1.1–1.5 lần lượt ứng với các tuần chính, còn công việc 1.6 được thực hiện xuyên suốt:
 
-| Giai đoạn WBS | Thời gian | Loại tuần | Hiền (PM) | Lợi (BA) | Trang (Dev/QA) | Tổng quỹ giờ giai đoạn |
+| Giai đoạn / khoảng thời gian | Thời gian | Loại tuần | Hiền (PM) | Lợi (BA) | Trang (Dev/QA) | Tổng quỹ giờ giai đoạn |
 | :--- | :--- | :--- | :---: | :---: | :---: | :---: |
 | **1.1 Khởi tạo & Xác định phạm vi** | Tuần 1–2 | 2 tuần thường | 22,50 h | 21,00 h | 22,50 h | **66,00 h** |
 | **1.2 Lập kế hoạch QLDA** | Tuần 3 | 1 tuần thường | 11,25 h | 10,50 h | 11,25 h | **33,00 h** |
 | **1.3 Phân tích & Thiết kế hệ thống** | Tuần 4–5 | 1 tuần thường + 1 tuần thi GK | 18,75 h | 17,25 h | 18,75 h | **54,75 h** |
 | **1.4 Phát triển sản phẩm & Thuật toán** | Tuần 6–8 | 3 tuần thường | 33,75 h | 31,50 h | 33,75 h | **99,00 h** |
 | **1.5 Kiểm thử & Thực nghiệm NCKH** | Tuần 9 | 1 tuần thường | 11,25 h | 10,50 h | 11,25 h | **33,00 h** |
-| **1.6 Giám sát, Tài liệu hóa & Bàn giao** | Tuần 10 *(+ rải đều Tuần 2–9)* | 1 tuần thi CK | 7,50 h | 6,75 h | 7,50 h | **21,75 h** |
+| **1.6 Giám sát, Tài liệu hóa & Bàn giao (riêng Tuần 10)** | Tuần 10 | 1 tuần thi CK | 7,50 h | 6,75 h | 7,50 h | **21,75 h** |
 | **TỔNG CỘNG (10 TUẦN)** | **Tuần 1–10** | **8 thường + 2 thi** | **105,00 h** | **97,50 h** | **105,00 h** | **307,50 h** |
 
-*(Lưu ý: Gói `1.6.1` và `1.6.2` thực hiện rải đều từ Tuần 2 đến Tuần 10, khi đánh giá cân bằng tải ở Tệp 03 cần tính gộp quỹ giờ rải đều tương ứng theo từng tuần.)*
+*(Lưu ý: Gói `1.6.1` và `1.6.2` thực hiện rải đều từ Tuần 2 đến Tuần 10. Dòng 1.6 trong bảng chỉ thể hiện capacity của Tuần 10; capacity các Tuần 2–9 đã nằm trong các giai đoạn thời gian tương ứng phía trên và không được cộng thêm lần nữa. Khi đánh giá cân bằng tải ở Tệp 03, cần phân bổ effort của hai gói này vào từng tuần thực hiện.)*
 
 ---
 
