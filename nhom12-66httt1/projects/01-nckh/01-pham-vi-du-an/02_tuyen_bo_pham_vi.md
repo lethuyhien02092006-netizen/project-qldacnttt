@@ -100,3 +100,4 @@ Sản phẩm và hồ sơ dự án được nghiệm thu khi đáp ứng **100%*
 ## 7. Cơ Chế Kiểm Soát Phạm Vi
 
 Tuyên bố phạm vi này là **đường cơ sở phạm vi (Scope Baseline)** chính thức của dự án. Mọi đề xuất bổ sung, điều chỉnh hoặc loại bỏ tính năng đều phải lập Yêu cầu thay đổi (`Change Request — CR`), đánh giá tác động về giờ công/đường găng/NCKH, được Nhóm trưởng (PM) và tập thể nhóm phê duyệt (hoặc tham vấn GVHD nếu thay đổi mục tiêu lớn), sau đó cập nhật đồng bộ sang `03_wbs_phan_ra_cong_viec.md` và ghi vào Nhật ký thay đổi tại `04_raci_va_kiem_soat_pham_vi.md`.
+
