@@ -29,8 +29,8 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | RBS-3.5 | Bộ dữ liệu NCKH | Tập dữ liệu chuỗi thời gian chi tiêu sinh viên chuẩn hóa `12 tháng` (tự thu thập/tổng hợp từ khảo sát ẩn danh & dữ liệu mẫu chuẩn hóa trong `seed_data.sql`) | `1` bộ dữ liệu (`12` tháng liên tục theo danh mục, `< 50 MB`) | Tháng / Dung lượng |
 | **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** |  |  |  |
 | RBS-4.1 | Chi phí trực tiếp (hạ tầng, API, tên miền, in ấn) | Công cụ/mã nguồn mở `0 VNĐ`; chi phí in ấn tài liệu/biên bản bảo vệ dự kiến `200.000 VNĐ` | `200.000` | VNĐ |
-| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo tổng nỗ lực cơ sở `244,31 giờ` và đơn giá `52.000 VNĐ/giờ` trong Tệp 02 | `12.704.120` | VNĐ |
-| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Dự phòng `15%` trên tổng chi phí cơ sở và tổng nỗ lực cơ sở theo Tệp 02 để ứng phó rủi ro kỹ thuật/tiến độ | `15%` (`36,65 giờ`; `1.935.618 VNĐ`) | % / giờ / VNĐ |
+| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo tổng nỗ lực cơ sở chưa làm tròn `244,333... giờ` và đơn giá `52.000 VNĐ/giờ` trong Tệp 02 | `12.705.333` | VNĐ |
+| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Dự phòng `15%` trên E cơ sở và chi phí cơ sở theo Tệp 02 để ứng phó rủi ro kỹ thuật/tiến độ | `15%` (`36,65 giờ`; `1.935.800 VNĐ`) | % / giờ / VNĐ |
 
 ---
 
@@ -59,6 +59,19 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | **SK-07** | Kiểm thử tự động (`test_app.py`) & Kiểm soát chất lượng | 2 | 3 | **4** | 3 | Trang chủ trì kiểm thử tự động; Lợi hỗ trợ test nghiệp vụ & UAT |
 | **SK-08** | Viết báo cáo khoa học NCKH & Thuyết trình (`baocao_doan.pdf`) | **4** | **4** | 3 | 4 | Đáp ứng tốt; Hiền & Lợi đồng chủ trì biên soạn |
 
+### 2.3. Kế hoạch đào tạo và Pair Work cho Skill Gap
+
+Thời lượng dưới đây là thời gian phiên ghép cặp; tổng person-hours tính cả người hướng dẫn và người học. Các phiên được tính bên trong E của gói WBS tương ứng, không cộng thêm vào tổng E.
+
+| Skill Gap | Pair Work | Thời lượng phiên | Thành phần tham gia | Tổng person-hours | WBS |
+|---|---|---:|---|---:|---|
+| SK-03 SQLite/CSDL | Trang ghép riêng với Hiền và Lợi để đọc schema, khóa ngoại và quy trình nạp dữ liệu | 2 phiên × 1 giờ | Trang, Hiền, Lợi | 4 | 1.3.3 |
+| SK-04 Backend/API | Trang ghép riêng với Hiền và Lợi để rà endpoint, luồng CRUD và cảnh báo | 2 phiên × 1,5 giờ | Trang, Hiền, Lợi | 6 | 1.4.2 |
+| SK-05 Dự báo/đo sai số | Hiền ghép với Lợi để kiểm chứng công thức và một lượt tính MAE/RMSE/MAPE | 1 phiên × 1 giờ | Hiền, Lợi | 2 | 1.5.2 |
+| **Tổng** | **6 giờ phiên ghép cặp** | **6 giờ** |  | **12** |  |
+
+Người học thực hiện lại một tác vụ nhỏ sau mỗi phiên; người hướng dẫn ghi nhận review trong Issue. Nếu cần thời gian ngoài E đã ước lượng, nhóm phải cập nhật PERT và đánh giá lại Capacity trước khi nhận thêm việc.
+
 ---
 
 ## 3. Quỹ Giờ Khả Dụng Thực Tế (`Available Hours`)
@@ -83,7 +96,7 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | **Nguyễn Thị Huyền Trang** | Dev/QA | 8 tuần | 15,0 h/tuần | 2 tuần | 10,0 h/tuần | 140,0 h | `0,75` | **`105,0 giờ`** |
 | **TỔNG TOÀN NHÓM** | — | **10 tuần** | — | — | — | **410,0 h** | **`0,75`** | **`307,5 giờ`** |
 
-> *Ghi chú:* `300 giờ công` là trần nỗ lực theo Project Baseline; `307,5 giờ` là năng lực khả dụng ước tính, không thay thế trần này. Theo Tệp 02, nhu cầu dự kiến gồm dự phòng là `280,96 giờ`, thấp hơn trần `300 giờ` là `19,04 giờ` và thấp hơn năng lực khả dụng là `26,54 giờ`. Đây là ước tính dựa trên lịch bận giả định; các thành viên cần kiểm tra lịch học/thi cá nhân để hiệu chỉnh nếu có sai lệch.
+> *Ghi chú:* `300 giờ công` là trần nỗ lực theo Project Baseline; `307,5 giờ` là năng lực khả dụng ước tính, không thay thế trần này. Theo Tệp 02, nhu cầu dự kiến gồm dự phòng là `280,98 giờ`, thấp hơn trần `300 giờ` là `19,02 giờ` và thấp hơn năng lực khả dụng là `26,52 giờ`. Đây là ước tính dựa trên lịch bận giả định; các thành viên cần kiểm tra lịch học/thi cá nhân để hiệu chỉnh nếu có sai lệch.
 
 ### 3.3. Phân bổ quỹ giờ khả dụng theo giai đoạn thời gian
 
@@ -122,3 +135,13 @@ Bảng dưới đây phân bổ **Capacity theo các giai đoạn thời gian** 
 | Khảo sát & UAT | Google Forms, Google Sheets | Khảo sát nhu cầu sinh viên lớp 66HTTT1 (GĐ 1.1) và thu thập phản hồi UAT (GĐ 1.5) | `0 VNĐ` | Đã sẵn sàng |
 | Dữ liệu nghiên cứu | Bộ dữ liệu chi tiêu sinh viên `12 tháng` (`seed_data.sql`) | Huấn luyện & đánh giá Walk-forward 4 mô hình (`MAE`, `RMSE`, `MAPE`) | `0 VNĐ` | Xây dựng & chuẩn hóa ở GĐ 1.3 |
 | Tài liệu & Báo cáo | Markdown, LaTeX / Word → PDF (`baocao_doan.pdf`) | Lưu trữ hồ sơ QLDA trên GitHub và xuất báo cáo NCKH nộp Hội đồng | `0 VNĐ` | Đã sẵn sàng |
+
+### 4.3. Giới hạn nguồn lực và phương án thay thế
+
+| Nguồn lực | Khả năng cung ứng hiện tại | Giới hạn / rủi ro | Phương án thay thế / điều kiện |
+|---|---|---|---|
+| Laptop cá nhân | 3 máy; dự kiến RAM 8–16 GB, CPU đa nhân | Cấu hình trong bảng 4.1 là tham khảo, chưa có xác nhận từng máy; thời gian chạy thực tế chưa đo | Chạy thử pipeline trên dữ liệu đại diện; nếu thiếu RAM/thời gian, giảm kích thước thử nghiệm hoặc xử lý theo đợt trên CPU |
+| Cloud/GPU miễn phí | Colab/Kaggle chỉ là phương án dự phòng; nhu cầu GPU dự kiến 0 giờ | Hạn mức, thời gian phiên và khả dụng phụ thuộc tài khoản/chính sách, không được xem là Capacity đảm bảo | Dùng laptop CPU và SQLite; các mô hình SMA/WMA/EMA/hồi quy tuyến tính không yêu cầu GPU |
+| API/Hosting | Không dự kiến dùng API trả phí; prototype chạy cục bộ | Không có quota/giá API để dự toán vì API trả phí nằm ngoài phạm vi; hosting công khai chưa được chốt | Không gọi API bên ngoài; nếu cần demo công khai, PM chọn phương án miễn phí trước, ghi hạn mức và rà ngân sách nếu chuyển sang trả phí |
+| Dataset | Dự kiến 12 tháng, dưới 50 MB; mô tả là khảo sát ẩn danh và dữ liệu mẫu | Chưa ghi nguồn cụ thể, giấy phép/đồng ý sử dụng, số dòng hoặc tình trạng nhãn; có rủi ro không được phép sử dụng | Chỉ dùng khi có minh chứng quyền sử dụng và ẩn danh; nếu không, thay bằng dữ liệu tổng hợp tự tạo hoặc dataset có giấy phép phù hợp |
+| Phần mềm/tài khoản | VS Code, Python, SQLite, GitHub và công cụ văn phòng miễn phí/bản giáo dục | Tính năng miễn phí, quyền truy cập và điều khoản có thể thay đổi; không dự toán tiện ích trả phí | Dùng Python/SQLite và Markdown cục bộ; chỉ lưu dữ liệu đã được phép sử dụng và ẩn danh trong kho nhóm |
