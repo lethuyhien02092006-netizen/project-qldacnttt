@@ -111,15 +111,15 @@ Bảng dưới đây phân bổ **Capacity theo các giai đoạn thời gian** 
 
 | Thành viên | Thiết bị | Cấu hình thực tế / Giả định | Vai trò sử dụng trong dự án | Đánh giá đáp ứng |
 | :--- | :--- | :--- | :--- | :---: |
-| **Lê Thúy Hiền** | Laptop cá nhân *(cần xác nhận dòng máy)* | CPU Core i5 / Ryzen 5 trở lên, RAM tối thiểu `8 GB`, SSD `256 GB` *(cần xác nhận thực tế)* | Quản lý GitHub Projects, chạy thử nghiệm script đánh giá mô hình, soạn báo cáo | Đáp ứng 100% *(theo giả định)* |
+|  **Lê Thúy Hiền** | Laptop HP Pavilion (`LAPTOP-H0209`) | **CPU:** Intel Core i5-1135G7 (Gen 11, 2.40 GHz)<br>**RAM:** `8.00 GB` (7.78 GB khả dụng)<br>**GPU:** Intel Iris Xe Graphics<br>**Ổ cứng:** SSD `512 GB` (476 GB thực tế, trống ~210 GB)<br>**HĐH:** Windows 64-bit | Quản lý GitHub Projects, chạy thử nghiệm script đánh giá mô hình, soạn báo cáo | **Đạt chuẩn tốt (Đáp ứng 100%)** |
 | **Ngô Thị Thu Lợi** | Laptop Dell (`DESKTOP-4QC8K3A`) | **CPU:** Intel Core i5-1235U (Gen 12, 1.30 GHz)<br>**RAM:** `16.0 GB` (15.7 GB khả dụng)<br>**GPU:** Intel Iris Xe Graphics<br>**Ổ cứng:** SSD `512 GB` (477 GB thực tế, trống ~163 GB)<br>**HĐH:** Windows 64-bit | Thiết kế UI/UX, chạy trình duyệt kiểm thử UAT, biên soạn SRS & báo cáo | **Vượt mức yêu cầu (Đáp ứng 100%)** |
 | **Nguyễn Thị Huyền Trang** | Laptop Lenovo ThinkPad (`Admin`) | **CPU:** Intel Core i5-8250U (Gen 8, 1.60 GHz – 1.80 GHz)<br>**RAM:** `8.00 GB` (7.90 GB khả dụng)<br>**Ổ cứng:** SSD tối thiểu `256 GB` *(cần xác nhận dung lượng thực tế)*<br>**HĐH:** Windows 64-bit | Chạy Python Local Server, SQLite, cài đặt 4 thuật toán & chạy `test_app.py` | **Đạt chuẩn tối thiểu (Đáp ứng 100%)** |
 
 #### Chi tiết đánh giá thiết bị từng thành viên
 
-1. **Lê Thúy Hiền — Laptop cá nhân *(cần xác nhận dòng máy)***
-   * **Cấu hình tiêu chuẩn áp dụng:** CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM tối thiểu `8 GB`, ổ cứng SSD `256 GB` trở lên.
-   * **Đánh giá đáp ứng:** Đủ năng lực vận hành trình duyệt quản lý GitHub Projects, chạy các script kiểm thử đánh giá độ đo mô hình (Precision, Recall, RMSE, MAE) và biên soạn báo cáo tiến độ. **Đạt 100% theo giả định.**
+1. **Lê Thúy Hiền — HP Pavilion (`LAPTOP-H0209`)**
+   * **Thông số thực tế:** CPU 11th Gen Intel Core i5-1135G7 (4 nhân 8 luồng, 2.40 GHz), RAM `8.00 GB` (7.78 GB khả dụng), GPU Intel Iris Xe Graphics, ổ cứng SSD `512 GB` (476 GB hiển thị thực tế, còn trống ~210 GB), hệ điều hành Windows 64-bit.
+   * **Đánh giá đáp ứng:** Cấu hình ổn định, đáp ứng tốt toàn bộ tác vụ quản lý dự án trên trình duyệt (GitHub Projects, biểu đồ Gantt), chạy các script thực nghiệm đánh giá độ đo mô hình dự báo (`MAE`, `RMSE`, `MAPE`) và tổng hợp báo cáo khoa học `baocao_doan.pdf`. **Đạt chuẩn tốt, đáp ứng 100%.**
 
 2. **Ngô Thị Thu Lợi — Dell Inspiron(`DESKTOP-4QC8K3A`)**
    * **Thông số thực tế:** CPU 12th Gen Intel Core i5-1235U (10 nhân 12 luồng, 1.30 GHz), RAM `16.0 GB` (15.7 GB khả dụng), GPU Intel Iris Xe Graphics, ổ cứng SSD `512 GB` (477 GB hiển thị thực tế, còn trống ~163 GB), hệ điều hành Windows 64-bit.
