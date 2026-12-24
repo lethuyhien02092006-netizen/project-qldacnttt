@@ -72,3 +72,5 @@ Khi kết thúc dự án, nhóm dự kiến bàn giao các sản phẩm cốt l�
 | 4 | **Nguyễn Thị Huyền Trang** | Lập trình & Kiểm thử (Dev/QA) | Thiết kế CSDL gọn nhẹ, cài đặt chính xác logic cảnh báo ngân sách, 4 thuật toán dự báo và kiểm thử không lỗi. | Cao |
 | 5 | **Sinh viên lớp 66HTTT1 (Nhóm khảo sát / Dùng thử)** | Người dùng mục tiêu (End-users) | Giao diện trực quan, thao tác ghi chép nhanh, cảnh báo dễ nhận biết và gợi ý dự báo sát thực tế chi tiêu sinh viên. | Trung bình |
 | 6 | **Khoa / Hội đồng đánh giá NCKH** | Đơn vị đánh giá học thuật | Tính khoa học của phép so sánh các phương pháp dự báo, số liệu minh bạch và khả năng ứng dụng thực tế cho sinh viên. | Trung bình |
+
+

@@ -9,35 +9,41 @@ gantt
     axisFormat  %d/%m
 
     section 1. Khởi tạo & Phạm vi
-    1.1.1 Khảo sát nhu cầu sinh viên       :done, t1, 2026-09-28, 7d
-    1.1.2 Lập Project Charter              :done, t2, 2026-09-28, 7d
-    1.1.3 Tuyên bố phạm vi Scope           :done, t3, 2026-10-05, 7d
+    1.1.1 Khảo sát nhu cầu sinh viên       :done, t1, 2026-11-02, 7d
+    1.1.2 Lập Project Charter              :done, t2, 2026-11-02, 7d
+    1.1.3 Tuyên bố phạm vi Scope           :done, t3, 2026-11-09, 7d
+    Milestone 1.1 Hoàn thành phạm vi        :milestone, m11, 2026-11-15, 0d
 
     section 2. Lập kế hoạch
-    1.2.1 Xây dựng WBS                     :done, t4, 2026-10-12, 4d
-    1.2.2 Lập biểu đồ Gantt                :done, t5, 2026-10-15, 4d
-    1.2.3 Kế hoạch chi phí & RACI          :done, t6, 2026-10-12, 7d
+    1.2.1 Xây dựng WBS                     :done, t4, 2026-11-16, 7d
+    1.2.2 Lập biểu đồ Gantt                :active, t5, 2026-11-16, 7d
+    1.2.3 Kế hoạch chi phí & RACI          :done, t6, 2026-11-16, 7d
+    Milestone 1.2 Hoàn thành kế hoạch       :milestone, m12, 2026-11-22, 0d
 
     section 3. Phân tích & Thiết kế
-    1.3.1 Đặc tả yêu cầu SRS               :done, t7, 2026-10-19, 7d
-    1.3.2 Thiết kế kiến trúc & API         :done, t8, 2026-10-26, 7d
-    1.3.3 Thiết kế CSDL & Dữ liệu mẫu      :done, t9, 2026-10-26, 7d
+    1.3.1 Đặc tả yêu cầu SRS               :active, t7, 2026-11-23, 7d
+    1.3.2 Thiết kế kiến trúc & API         :t8, 2026-11-30, 7d
+    1.3.3 Thiết kế CSDL & Dữ liệu mẫu      :t9, 2026-11-30, 7d
+    Milestone 1.3 Hoàn thành thiết kế       :milestone, m13, 2026-12-06, 0d
 
     section 4. Phát triển & Thuật toán
-    1.4.1 Xây dựng Database SQLite         :done, t10, 2026-11-02, 4d
-    1.4.2 Backend API Thu/Chi & Cảnh báo   :done, t11, 2026-11-05, 10d
-    1.4.3 Module Dự báo (SMA/WMA/EMA/LR)   :done, t12, 2026-11-09, 10d
-    1.4.4 Giao diện Web Frontend           :done, t13, 2026-11-12, 12d
+    1.4.1 Xây dựng Database SQLite         :t10, 2026-12-07, 7d
+    1.4.2 Backend API Thu/Chi & Cảnh báo   :crit, t11, 2026-12-07, 14d
+    1.4.3 Module Dự báo (SMA/WMA/EMA/LR)   :t12, 2026-12-14, 14d
+    1.4.4 Giao diện Web Frontend           :crit, t13, 2026-12-14, 14d
+    Milestone 1.4 Hoàn thành phát triển     :milestone, m14, 2026-12-27, 0d
 
     section 5. Kiểm thử & Đánh giá
-    1.5.1 Kiểm thử chức năng & Cảnh báo    :done, t14, 2026-11-23, 5d
-    1.5.2 Đánh giá MAE, RMSE, MAPE         :done, t15, 2026-11-24, 6d
-    1.5.3 UAT & Sửa lỗi                    :done, t16, 2026-11-28, 4d
+    1.5.1 Kiểm thử chức năng & Cảnh báo    :crit, t14, 2026-12-28, 7d
+    1.5.2 Đánh giá MAE, RMSE, MAPE         :t15, 2026-12-28, 7d
+    1.5.3 UAT & Sửa lỗi                    :crit, t16, 2026-12-28, 7d
+    Milestone 1.5 Hoàn thành đánh giá       :milestone, m15, 2027-01-03, 0d
 
     section 6. Giám sát & Bàn giao
-    1.6.1 Sổ rủi ro & Báo cáo tiến độ      :active, t17, 2026-10-05, 60d
-    1.6.2 Viết Báo cáo tổng kết PDF        :done, t18, 2026-11-30, 5d
-    1.6.3 Đóng gói GitHub & Nghiệm thu     :done, t19, 2026-12-04, 3d
+    1.6.1 Sổ rủi ro & Báo cáo tiến độ      :active, t17, 2026-11-09, 63d
+    1.6.2 Viết Báo cáo tổng kết PDF        :crit, t18, 2027-01-04, 7d
+    1.6.3 Đóng gói GitHub & Nghiệm thu     :crit, t19, 2027-01-04, 7d
+    Milestone 1.6 Bàn giao dự án            :milestone, m16, 2027-01-10, 0d
 ```
 
 ---
