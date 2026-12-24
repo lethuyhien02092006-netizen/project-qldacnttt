@@ -72,9 +72,7 @@ Tổng phương sai được tính từ các phương sai **chưa làm tròn** c
   95% cho **tổng nỗ lực** là `E_total +/- 1.96 * sigma_total`, xấp xỉ
   **[231.78, 256.88] giờ công**.
 
-Đây là khoảng tin cậy cho tổng giờ công ước lượng, không phải ngày hoàn thành
-lịch. Muốn suy ra khoảng thời gian lịch cần xét quan hệ phụ thuộc, công việc song
-song và đường găng. Các giá trị `V_i` trong bảng làm tròn 2 chữ số để trình bày;
+Đây là khoảng tin cậy cho tổng giờ công ước lượng, không phải ngày hoàn thành lịch. Muốn suy ra khoảng thời gian lịch cần xét quan hệ phụ thuộc, công việc song song và đường găng. Các giá trị `V_i` trong bảng làm tròn 2 chữ số để trình bày;
 `V_total` được tính từ giá trị chính xác trước khi làm tròn.
 
 ### 4.2. Bảng cảnh báo các gói có `sigma >= 2.00`

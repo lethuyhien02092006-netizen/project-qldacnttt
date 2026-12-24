@@ -29,8 +29,8 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | RBS-3.5 | Bộ dữ liệu NCKH | Tập dữ liệu chuỗi thời gian chi tiêu sinh viên chuẩn hóa `12 tháng` (tự thu thập/tổng hợp từ khảo sát ẩn danh & dữ liệu mẫu chuẩn hóa trong `seed_data.sql`) | `1` bộ dữ liệu (`12` tháng liên tục theo danh mục, `< 50 MB`) | Tháng / Dung lượng |
 | **RBS-4** | **Ngân sách & Dự phòng (Budget & Contingency)** |  |  |  |
 | RBS-4.1 | Chi phí trực tiếp (hạ tầng, API, tên miền, in ấn) | Công cụ/mã nguồn mở `0 VNĐ`; chi phí in ấn tài liệu/biên bản bảo vệ dự kiến `200.000 VNĐ` | `200.000` | VNĐ |
-| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo tổng nỗ lực cơ sở chưa làm tròn `244,333... giờ` và đơn giá `52.000 VNĐ/giờ` trong Tệp 02 | `12.705.333` | VNĐ |
-| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Dự phòng `15%` trên E cơ sở và chi phí cơ sở theo Tệp 02 để ứng phó rủi ro kỹ thuật/tiến độ | `15%` (`36,65 giờ`; `1.935.800 VNĐ`) | % / giờ / VNĐ |
+| RBS-4.2 | Chi phí nhân công quy đổi giả định | Quy đổi theo tổng nỗ lực cơ sở `244,31 giờ` và đơn giá `52.000 VNĐ/giờ` trong Tệp 02 | `12.704.120` | VNĐ |
+| RBS-4.3 | Quỹ dự phòng rủi ro (`Contingency Reserve`) | Dự phòng `15%` trên tổng chi phí cơ sở và tổng nỗ lực cơ sở theo Tệp 02 để ứng phó rủi ro kỹ thuật/tiến độ | `15%` (`36,65 giờ`; `1.935.618 VNĐ`) | % / giờ / VNĐ |
 
 ---
 
@@ -59,19 +59,6 @@ Nhóm nhận diện đầy đủ **4 nhóm nguồn lực** phục vụ triển k
 | **SK-07** | Kiểm thử tự động (`test_app.py`) & Kiểm soát chất lượng | 2 | 3 | **4** | 3 | Trang chủ trì kiểm thử tự động; Lợi hỗ trợ test nghiệp vụ & UAT |
 | **SK-08** | Viết báo cáo khoa học NCKH & Thuyết trình (`baocao_doan.pdf`) | **4** | **4** | 3 | 4 | Đáp ứng tốt; Hiền & Lợi đồng chủ trì biên soạn |
 
-### 2.3. Kế hoạch đào tạo và Pair Work cho Skill Gap
-
-Thời lượng dưới đây là thời gian phiên ghép cặp; tổng person-hours tính cả người hướng dẫn và người học. Các phiên được tính bên trong E của gói WBS tương ứng, không cộng thêm vào tổng E.
-
-| Skill Gap | Pair Work | Thời lượng phiên | Thành phần tham gia | Tổng person-hours | WBS |
-|---|---|---:|---|---:|---|
-| SK-03 SQLite/CSDL | Trang ghép riêng với Hiền và Lợi để đọc schema, khóa ngoại và quy trình nạp dữ liệu | 2 phiên × 1 giờ | Trang, Hiền, Lợi | 4 | 1.3.3 |
-| SK-04 Backend/API | Trang ghép riêng với Hiền và Lợi để rà endpoint, luồng CRUD và cảnh báo | 2 phiên × 1,5 giờ | Trang, Hiền, Lợi | 6 | 1.4.2 |
-| SK-05 Dự báo/đo sai số | Hiền ghép với Lợi để kiểm chứng công thức và một lượt tính MAE/RMSE/MAPE | 1 phiên × 1 giờ | Hiền, Lợi | 2 | 1.5.2 |
-| **Tổng** | **6 giờ phiên ghép cặp** | **6 giờ** |  | **12** |  |
-
-Người học thực hiện lại một tác vụ nhỏ sau mỗi phiên; người hướng dẫn ghi nhận review trong Issue. Nếu cần thời gian ngoài E đã ước lượng, nhóm phải cập nhật PERT và đánh giá lại Capacity trước khi nhận thêm việc.
-
 ---
 
 ## 3. Quỹ Giờ Khả Dụng Thực Tế (`Available Hours`)
@@ -79,7 +66,7 @@ Người học thực hiện lại một tác vụ nhỏ sau mỗi phiên; ngư�
 ### 3.1. Giả định tính toán quỹ giờ (đã trừ lịch học, lịch thi và áp dụng Focus Factor)
 
 * **Thời gian thực hiện dự án:** `10 tuần` (Tuần 1 đến Tuần 10).
-* **Lịch bận cố định đã khấu trừ:** Lịch học chính khóa trên lớp (\~18–22 giờ/tuần), thời gian tự học các học phần khác, sinh hoạt cá nhân và **2 tuần cao điểm thi giữa kỳ (Tuần 5) & thi cuối kỳ (Tuần 10)**.
+* **Lịch bận cố định đã khấu trừ:** Giả định lịch học chính khóa trên lớp (\~18–22 giờ/tuần), thời gian tự học các học phần khác, sinh hoạt cá nhân và **2 tuần cao điểm thi giữa kỳ (Tuần 5) & thi cuối kỳ (Tuần 10)**.
 * **Hệ số hiệu suất thực tế (`Focus Factor`):** Áp dụng **`0,75`** (nằm trong chuẩn `0,70–0,80`) để loại trừ thời gian chuyển đổi ngữ cảnh, đọc lại tài liệu và gián đoạn ngoài ý muốn.
 * **Công thức:**
 
@@ -96,7 +83,9 @@ Người học thực hiện lại một tác vụ nhỏ sau mỗi phiên; ngư�
 | **Nguyễn Thị Huyền Trang** | Dev/QA | 8 tuần | 15,0 h/tuần | 2 tuần | 10,0 h/tuần | 140,0 h | `0,75` | **`105,0 giờ`** |
 | **TỔNG TOÀN NHÓM** | — | **10 tuần** | — | — | — | **410,0 h** | **`0,75`** | **`307,5 giờ`** |
 
-> *Ghi chú:* `300 giờ công` là trần nỗ lực theo Project Baseline; `307,5 giờ` là năng lực khả dụng ước tính, không thay thế trần này. Theo Tệp 02, nhu cầu dự kiến gồm dự phòng là `280,98 giờ`, thấp hơn trần `300 giờ` là `19,02 giờ` và thấp hơn năng lực khả dụng là `26,52 giờ`. Đây là ước tính dựa trên lịch bận giả định; các thành viên cần kiểm tra lịch học/thi cá nhân để hiệu chỉnh nếu có sai lệch.
+> *Ghi chú:* `300 giờ công` là trần nỗ lực theo Project Baseline; `307,5 giờ` là năng lực khả dụng ước tính, không thay thế trần này. Theo Tệp 02, nhu cầu dự kiến gồm dự phòng là `280,96 giờ`, thấp hơn trần `300 giờ` là `19,04 giờ` và thấp hơn năng lực khả dụng là `26,54 giờ`. Đây là ước tính dựa trên lịch bận giả định; các thành viên cần kiểm tra lịch học/thi cá nhân để hiệu chỉnh nếu có sai lệch.
+
+**Khả dụng sau khi đối chiếu baseline:** `307,5 - 300 = 7,5 giờ` vượt trần nỗ lực của dự án. Khi quản lý thực tế, các giờ bổ sung không được tự động chuyển thành nhân lực tăng thêm; trước khi sử dụng phần vượt trần, PM cần xin chấp thuận điều chỉnh baseline hoặc cân đối công việc trong 300 giờ định mức.
 
 ### 3.3. Phân bổ quỹ giờ khả dụng theo giai đoạn thời gian
 
@@ -120,20 +109,36 @@ Bảng dưới đây phân bổ **Capacity theo các giai đoạn thời gian** 
 
 ### 4.1. Thiết bị phần cứng cá nhân (Laptop)
 
-| Thành viên | Thiết bị | Cấu hình tham khảo *(nhóm xác nhận lại)* | Vai trò sử dụng trong dự án | Đánh giá đáp ứng |
+| Thành viên | Thiết bị | Cấu hình thực tế / Giả định | Vai trò sử dụng trong dự án | Đánh giá đáp ứng |
 | :--- | :--- | :--- | :--- | :---: |
-| **Lê Thúy Hiền** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Quản lý GitHub Projects, chạy thử nghiệm script đánh giá mô hình, soạn báo cáo | Đáp ứng 100% |
-| **Ngô Thị Thu Lợi** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Thiết kế UI/UX, chạy trình duyệt kiểm thử UAT, biên soạn SRS & báo cáo | Đáp ứng 100% |
-| **Nguyễn Thị Huyền Trang** | Laptop cá nhân | CPU Intel Core i5 / AMD Ryzen 5 trở lên, RAM `8–16 GB`, SSD `256–512 GB` | Chạy Python Local Server, SQLite, cài đặt 4 thuật toán & chạy `test_app.py` | Đáp ứng 100% |
+|  **Lê Thúy Hiền** | Laptop HP Pavilion (`LAPTOP-H0209`) | **CPU:** Intel Core i5-1135G7 (Gen 11, 2.40 GHz)<br>**RAM:** `8.00 GB` (7.78 GB khả dụng)<br>**GPU:** Intel Iris Xe Graphics<br>**Ổ cứng:** SSD `512 GB` (476 GB thực tế, trống ~210 GB)<br>**HĐH:** Windows 64-bit | Quản lý GitHub Projects, chạy thử nghiệm script đánh giá mô hình, soạn báo cáo | **Đạt chuẩn tốt (Đáp ứng 100%)** |
+| **Ngô Thị Thu Lợi** | Laptop Dell (`DESKTOP-4QC8K3A`) | **CPU:** Intel Core i5-1235U (Gen 12, 1.30 GHz)<br>**RAM:** `16.0 GB` (15.7 GB khả dụng)<br>**GPU:** Intel Iris Xe Graphics<br>**Ổ cứng:** SSD `512 GB` (477 GB thực tế, trống ~163 GB)<br>**HĐH:** Windows 64-bit | Thiết kế UI/UX, chạy trình duyệt kiểm thử UAT, biên soạn SRS & báo cáo | **Vượt mức yêu cầu (Đáp ứng 100%)** |
+| **Nguyễn Thị Huyền Trang** | Laptop Lenovo ThinkPad (`Admin`) | **CPU:** Intel Core i5-8250U (Gen 8, 1.60 GHz – 1.80 GHz)<br>**RAM:** `8.00 GB` (7.90 GB khả dụng)<br>**Ổ cứng:** SSD tối thiểu `256 GB` *(cần xác nhận dung lượng thực tế)*<br>**HĐH:** Windows 64-bit | Chạy Python Local Server, SQLite, cài đặt 4 thuật toán & chạy `test_app.py` | **Đạt chuẩn tối thiểu (Đáp ứng 100%)** |
+
+#### Chi tiết đánh giá thiết bị từng thành viên
+
+1. **Lê Thúy Hiền — HP Pavilion (`LAPTOP-H0209`)**
+   * **Thông số thực tế:** CPU 11th Gen Intel Core i5-1135G7 (4 nhân 8 luồng, 2.40 GHz), RAM `8.00 GB` (7.78 GB khả dụng), GPU Intel Iris Xe Graphics, ổ cứng SSD `512 GB` (476 GB hiển thị thực tế, còn trống ~210 GB), hệ điều hành Windows 64-bit.
+   * **Đánh giá đáp ứng:** Cấu hình ổn định, đáp ứng tốt toàn bộ tác vụ quản lý dự án trên trình duyệt (GitHub Projects, biểu đồ Gantt), chạy các script thực nghiệm đánh giá độ đo mô hình dự báo (`MAE`, `RMSE`, `MAPE`) và tổng hợp báo cáo khoa học `baocao_doan.pdf`. **Đạt chuẩn tốt, đáp ứng 100%.**
+
+2. **Ngô Thị Thu Lợi — Dell Inspiron(`DESKTOP-4QC8K3A`)**
+   * **Thông số thực tế:** CPU 12th Gen Intel Core i5-1235U (10 nhân 12 luồng, 1.30 GHz), RAM `16.0 GB` (15.7 GB khả dụng), GPU Intel Iris Xe Graphics, ổ cứng SSD `512 GB` (477 GB hiển thị thực tế, còn trống ~163 GB), hệ điều hành Windows 64-bit.
+   * **Đánh giá đáp ứng:** Cấu hình vượt xa mức tối thiểu giả định. Dung lượng RAM `16 GB` cùng card đồ họa Iris Xe đảm bảo thiết kế UI/UX (Figma, Draw.io), kiểm thử giao diện UAT đa trình duyệt và biên soạn tài liệu SRS/báo cáo dung lượng lớn mượt mà. **Vượt chuẩn giả định, đáp ứng 100%.**
+
+3. **Nguyễn Thị Huyền Trang — Lenovo ThinkPad (`Admin`)**
+   * **Thông số thực tế:** CPU Intel Core i5-8250U (Gen 8, 4 nhân 8 luồng, 1.60 GHz – 1.80 GHz), RAM `8.00 GB` (7.90 GB khả dụng), ổ cứng SSD tối thiểu `256 GB` *(cần bổ sung dung lượng thực tế)*, hệ điều hành Windows 64-bit.
+   * **Đánh giá đáp ứng:** Khớp đúng chuẩn cấu hình tối thiểu đề ra. Vi xử lý 4 nhân 8 luồng và RAM `8 GB` đáp ứng ổn định việc vận hành Python Local Server, truy vấn cơ sở dữ liệu SQLite, cài đặt 4 thuật toán gợi ý và thực thi bộ kiểm thử tự động `test_app.py`. **Đạt chuẩn tối thiểu, đáp ứng 100%.**
 
 ### 4.2. Công cụ phần mềm, quản trị & nguồn dữ liệu
 
 | Hạng mục | Tên công cụ / Nguồn | Mục đích sử dụng | Chi phí | Trạng thái sẵn sàng |
 | :--- | :--- | :--- | :---: | :---: |
 | Quản lý mã nguồn & Tiến độ | Git, GitHub (`nhom12-66httt1`), GitHub Projects | Lưu trữ mã nguồn, phân rã Issues/Milestones, theo dõi Estimate & Target Date | `0 VNĐ` | Đã sẵn sàng từ Task 02 |
-| Môi trường phát triển (IDE) | Visual Studio Code + Python 3.x + SQLite3 | Lập trình `server.py`, `budget_service.py`, `forecasting.py`, `test_app.py`, HTML/CSS/JS | `0 VNĐ` | Đã cài đặt trên 3 máy |
+| Môi trường phát triển (IDE) | Visual Studio Code + Python 3.x + SQLite3 | Lập trình `server.py`, `budget_service.py`, `forecasting.py`, `test_app.py`, HTML/CSS/JS | `0 VNĐ` | Kế hoạch sử dụng chung; cần xác nhận phiên bản đã cài trên 3 máy |
 | Khảo sát & UAT | Google Forms, Google Sheets | Khảo sát nhu cầu sinh viên lớp 66HTTT1 (GĐ 1.1) và thu thập phản hồi UAT (GĐ 1.5) | `0 VNĐ` | Đã sẵn sàng |
-| Dữ liệu nghiên cứu | Bộ dữ liệu chi tiêu sinh viên `12 tháng` (`seed_data.sql`) | Huấn luyện & đánh giá Walk-forward 4 mô hình (`MAE`, `RMSE`, `MAPE`) | `0 VNĐ` | Xây dựng & chuẩn hóa ở GĐ 1.3 |
+| Dữ liệu nghiên cứu | Bộ dữ liệu chi tiêu sinh viên `12 tháng` (`seed_data.sql`) | Huấn luyện & đánh giá Walk-forward 4 mô hình (`MAE`, `RMSE`, `MAPE`) | `0 VNĐ` | Dự kiến xây dựng & chuẩn hóa ở GĐ 1.3 |
+| Tài liệu & Báo cáo | Markdown, LaTeX / Word → PDF (`baocao_doan.pdf`) | Lưu trữ hồ sơ QLDA trên GitHub và xuất báo cáo NCKH nộp Hội đồng | `0 VNĐ` | Đã sẵn sàng |
+| Dữ liệu nghiên cứu | Bộ dữ liệu chi tiêu sinh viên `12 tháng` (`seed_data.sql`) | Huấn luyện & đánh giá Walk-forward 4 mô hình (`MAE`, `RMSE`, `MAPE`) | `0 VNĐ` | Dự kiến xây dựng & chuẩn hóa ở GĐ 1.3 |
 | Tài liệu & Báo cáo | Markdown, LaTeX / Word → PDF (`baocao_doan.pdf`) | Lưu trữ hồ sơ QLDA trên GitHub và xuất báo cáo NCKH nộp Hội đồng | `0 VNĐ` | Đã sẵn sàng |
 
 ### 4.3. Giới hạn nguồn lực và phương án thay thế
