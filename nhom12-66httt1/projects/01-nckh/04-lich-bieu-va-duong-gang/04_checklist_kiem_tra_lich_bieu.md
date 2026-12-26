@@ -97,7 +97,7 @@ trình bày/nộp tài liệu. Đánh dấu `[x]` khi nội dung đã có minh c
 - [x] **C24. Có biểu đồ Gantt tóm tắt.**
   Minh chứng: Mermaid Gantt 12 tuần trong tài liệu Task 04.
 
-- [ ] **C25. Baseline 12 tuần đã được PM xác nhận trên GitHub Project.**
+- [x] **C25. Baseline 12 tuần đã được PM xác nhận trên GitHub Project.**
   Minh chứng/Vị trí cần cập nhật: PM cần thống nhất ngày bắt đầu/kết thúc, Target Date
   và các milestone trên Project. Nếu giữ mục tiêu 10 tuần, phải có phương án rút ngắn
   CPM được phê duyệt.
